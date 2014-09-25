@@ -1,1 +1,0 @@
-This will be the documentation about the architecture of the plugin and the extension.
