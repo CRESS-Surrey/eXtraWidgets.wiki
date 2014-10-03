@@ -27,3 +27,7 @@
 ### `xw:property-keys` _widget-key_
 
 ***
+
+### `xw:properties`
+
+***
