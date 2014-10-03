@@ -4,7 +4,7 @@
 
 ***
 
-### `xw:add` _widget-key_
+### `xw:add` _widget-kind_ _widget-key_
 
 ***
 
