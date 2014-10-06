@@ -8,9 +8,7 @@
 
 ## xw:add
 
-`xw:add` _widget-kind_ _widget-key_
-
-`(xw:add ` _widget-kind_ _widget-key_ _property-key1_ _property-value1_ ...`)`
+`xw:add` _widget-key_ _property-list_
 
 ***
 
