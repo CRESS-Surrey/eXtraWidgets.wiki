@@ -1,51 +1,51 @@
 ***
 
-### xw:version
+## xw:version
 
-#### `xw:version`
-
-***
-
-### xw:add
-
-#### `xw:add` _widget-kind_ _widget-key_
-
-#### `(xw:add ` _widget-kind_ _widget-key_ _property-key1_ _property-value1_ ...`)`
+`xw:version`
 
 ***
 
-### xw:remove
+## xw:add
 
-#### `xw:remove` _widget-key_
+`xw:add` _widget-kind_ _widget-key_
 
-***
-
-### xw:get
-
-#### `xw:get` _property-key_ _widget-key_
+`(xw:add ` _widget-kind_ _widget-key_ _property-key1_ _property-value1_ ...`)`
 
 ***
 
-### xw:set
+## xw:remove
 
-#### `xw:set` _property-key_ _widget-key_ _property-value_
-
-***
-
-### xw:widget-keys
-
-#### `xw:widget-keys`
+`xw:remove` _widget-key_
 
 ***
 
-### xw:property-keys
+## xw:get
 
-#### `xw:property-keys` _widget-key_
+`xw:get` _property-key_ _widget-key_
 
 ***
 
-### xw:properties
+## xw:set
 
-#### `xw:properties`
+`xw:set` _property-key_ _widget-key_ _property-value_
+
+***
+
+## xw:widget-keys
+
+`xw:widget-keys`
+
+***
+
+## xw:property-keys
+
+`xw:property-keys` _widget-key_
+
+***
+
+## xw:properties
+
+`xw:properties`
 
 ***
