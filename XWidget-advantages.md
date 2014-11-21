@@ -3,3 +3,5 @@ Dynamic interface blocks, with number controlled by variable (eg number of messa
 Label text independent of variable name
 
 Potential for new input widgets (multi-choice checkboxes, tables)
+
+Flexible formatting (eg hide, colours)
