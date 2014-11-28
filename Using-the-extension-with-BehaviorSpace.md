@@ -62,13 +62,16 @@ end
 
 You may have your own reasons from preferring one direction over another, but as far as I can see, it comes down to a trade-off between speed and what I'd call "interactivity".
 
-Both of those trade-offs only come into play if you're actually doing something with your parameters _during_ a run. To make this clear, let's add a trivial `go` procedure that give each turtle a 1% chance of dying and replace the dead ones:
+Both of those trade-offs only come into play if you're actually doing something with your parameters _during_ a run. To make this clear, let's add a trivial `go` procedure that gives each turtle a 1% chance of dying and replaces the dead ones:
 ```
 to go
   ask turtles [ if random 100 < 1 [ die ] ]
-  create-turtles (population - count turtles)
+  create-turtles (xw:get "population" - count turtles)
 end
 ```
+
+This is the "Direction A" version: it uses `xw:get` on the slider widget to get the parameter value. It is _slower_ than accessing a global variable. On the other hand, it gives the user of your model the option of fiddling with your population slider while the model is running and have the model react to it in real time.
+
 
 
 ```
