@@ -80,7 +80,7 @@ to go
 end
 ```
 
-It is a bit faster, but less flexible: since the value of the global variable has been set from the slider during `setup`, changes to the slider while the model is running are not taken into account. If you don't care about that kind of interactivity, then Widgets-to-Globals is probably the way to go, especially if you are going to run a lot of experiments and care about speed.
+It is a bit faster, but less flexible: since the value of the global variable has been set from the slider during `setup`, changes to the slider while the model is running are not taken into account. (To make this clear to your users, you may want to do `xw:ask xw:widgets [ xw:set-enabled? false ]` at the end of your `setup`.) If you don't care about that kind of interactivity, then Widgets-to-Globals is probably the way to go, especially if you are going to run a lot of experiments and care about speed.
 
 # Reducing Boilerplate
 
