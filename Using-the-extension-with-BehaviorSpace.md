@@ -72,7 +72,7 @@ end
 
 This is the Globals-to-Widgets version. It uses `xw:get` on the slider widget to get the parameter value. It is _slower_ than accessing a global variable. On the other hand, it gives the user of your model the option of fiddling with the population slider while the model is running and have the model react to it in real time.
 
-The Widgets-to-Globals version uses the global directly:
+The Widgets-to-Globals version uses the global variable directly:
 ```
 to go
   ask turtles [ if random 100 < 1 [ die ] ]
@@ -82,17 +82,38 @@ end
 
 It is a bit faster, but less flexible: since the value of the global variable has been set from the slider during `setup`, changes to the slider while the model runs won't be taken into account. If you don't care about that kind of interactivity, then Widgets-to-Globals is probably the way to go, especially if you are going to run a lot of experiments and care about speed.
 
+# Reducing Boilerplate
 
+You are going to have to create the globals. There is no way around that. But does it mean that you are also going to have to transfer their values one by one? In the example above, we had only the _population_ parameters, so it was no big deal. In the Widgets-to-Globals direction, we had:
 
 ```
+if behaviorspace-run-number = 0 [
+  set population xw:get "population" 
+]
+```
+
+But what if you have _a whole lot_ of parameters? (Which may very well be the case because why else would you want a bunch of extra tabs?) You could do something like this:
+
+```
+if behaviorspace-run-number = 0 [
+  set alpha xw:get "alpha" 
+  set beta xw:get "beta" 
+  set gamma xw:get "gamma" 
+  set delta xw:get "delta" 
+  set epsilon xw:get "epsilon" 
+  set zeta xw:get "zeta" 
+  ; etc.
+]
+```
+
+But here is another way:
+```
 to set-globals-from-widgets
-  xw:ask xw:widgets with [ xw:kind != "NOTE" ] [
+  xw:ask xw:widgets [
     run (word "set " xw:key " " format xw:get xw:key)
   ]
 end
-```   
 
-```
 to-report format-for-run [ value ]
   report ifelse-value is-string? value
     [ (word "\"" value "\"") ]
@@ -102,3 +123,5 @@ to-report format-for-run [ value ]
     ]
 end
 ```
+
+The example above uses all `xw:widgets`, but you may want to filter them, e.g., by excluding notes: `xw:widgets with [ xw:kind != "NOTE" ]`.
