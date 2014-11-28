@@ -16,6 +16,7 @@ end
 As long as you don't care about BehaviorSpace, you can just use `xw:get` on that slider to get your _population_ value at startup:
 ```
 to setup
+  clear-all
   create-turtles xw:get "population"
 end
 ```
@@ -29,12 +30,13 @@ And then you can add `["population" 1 1 100]` as part of your experiment definit
 
 You can approach this problem from two different directions.
 
-## Direction A: from globals to widgets
+## Direction A: from Globals to Widgets
 
-In this scenario, you override the value of the widget with the value of the global, but _you only do this if you are running a BehaviorSpace experiment_. (When you are not running BehaviorSpace all your globals are automatically set to `0`, and you most probably _don't_ want to set all your widgets to `0`.) You can check that BehaviorSpace is running using the [`behaviorspace-run-number`](http://ccl.northwestern.edu/netlogo/docs/dictionary.html#behaviorspace-run-number) reporter, which will report `0` when BehaviorSpace is **not** running:
+In this scenario, you override the value of the widget with the value of the global, but _you only do this if you are running a BehaviorSpace experiment_. (When you are not running BehaviorSpace all your globals are automatically set to `0`, and you most probably _don't_ want to set all your widgets to `0`.) You can check that BehaviorSpace is running using the [`behaviorspace-run-number`](http://ccl.northwestern.edu/netlogo/docs/dictionary.html#behaviorspace-run-number) reporter, which will report `0` when BehaviorSpace is not running:
 
 ```
 to setup
+  clear-all
   if behaviorspace-run-number != 0 [
     xw:set "population" population
   ]
@@ -42,7 +44,21 @@ to setup
 end
 ```
 
-## Direction B: from widgets to globals
+## Direction B: from Widgets to Globals
+
+In this other scenario, you initialize the values of the globals using values from the widgets, but you only do this if BehaviorSpace is _not_ running. (If it _is_ running, you don't want the widgets to interfere with the values of the global variables that BehaviorSpace is controlling.) The code is basically the reverse of what we have seen above:
+
+```
+to setup
+  clear-all
+  if behaviorspace-run-number = 0 [
+    set population xw:get "population" 
+  ]
+  create-turtles population
+end
+```
+
+## Pros and Cons
 
 
 
