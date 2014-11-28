@@ -80,11 +80,11 @@ to go
 end
 ```
 
-It is a bit faster, but less flexible: since the value of the global variable has been set from the slider during `setup`, changes to the slider while the model runs won't be taken into account. If you don't care about that kind of interactivity, then Widgets-to-Globals is probably the way to go, especially if you are going to run a lot of experiments and care about speed.
+It is a bit faster, but less flexible: since the value of the global variable has been set from the slider during `setup`, changes to the slider while the model is running are not taken into account. If you don't care about that kind of interactivity, then Widgets-to-Globals is probably the way to go, especially if you are going to run a lot of experiments and care about speed.
 
 # Reducing Boilerplate
 
-You are going to have to create the globals. There is no way around that. But does it mean that you are also going to have to transfer their values one by one? In the example above, we had only the _population_ parameters, so it was no big deal. In the Widgets-to-Globals direction, we had:
+You are going to have to create the globals. There is no way around that. But does it mean that you are also going to have to transfer their values one by one? In the example above, we had only the _population_ parameter, so it was no big deal. In the Widgets-to-Globals direction, it was just:
 
 ```
 if behaviorspace-run-number = 0 [
@@ -123,7 +123,7 @@ to-report format-for-run [ value ]
     ]
 end
 ```
-The above code dynamically generates _strings_ like `"set alpha xw:get \"alpha\""` and _runs_ them using NetLogo's [`run`](http://ccl.northwestern.edu/netlogo/docs/dictionary.html#run) command. You'd call this in your setup procedure:
+The above code dynamically generates _strings_ like `"set alpha xw:get \"alpha\""` and _runs_ them using NetLogo's [`run`](http://ccl.northwestern.edu/netlogo/docs/dictionary.html#run) command. You'd call this in your `setup` procedure:
 ```
 if behaviorspace-run-number = 0 [
   set-globals-from-widgets
