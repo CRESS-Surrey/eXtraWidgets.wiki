@@ -30,7 +30,7 @@ And then you can add `["population" 1 1 100]` as part of your experiment definit
 
 You can approach this problem from two different directions.
 
-## Direction A: from Globals to Widgets
+## The Globals-to-Widgets Direction
 
 In this scenario, you override the value of the widget with the value of the global, but _you only do this if you are running a BehaviorSpace experiment_. (When you are not running BehaviorSpace all your globals are automatically set to `0`, and you most probably _don't_ want to set all your widgets to `0`.) You can check that BehaviorSpace is running using the [`behaviorspace-run-number`](http://ccl.northwestern.edu/netlogo/docs/dictionary.html#behaviorspace-run-number) reporter, which will report `0` when BehaviorSpace is not running:
 
@@ -44,7 +44,7 @@ to setup
 end
 ```
 
-## Direction B: from Widgets to Globals
+## The Widgets-to-Globals Direction
 
 In this other scenario, you initialize the values of the globals using values from the widgets, but you only do this if BehaviorSpace is _not_ running. (If it _is_ running, you don't want the widgets to interfere with the values of the global variables that BehaviorSpace is controlling.) The code is basically the reverse of what we have seen above:
 
@@ -70,7 +70,17 @@ to go
 end
 ```
 
-This is the "Direction A" version: it uses `xw:get` on the slider widget to get the parameter value. It is _slower_ than accessing a global variable. On the other hand, it gives the user of your model the option of fiddling with your population slider while the model is running and have the model react to it in real time.
+This is the Globals-to-Widgets version. It uses `xw:get` on the slider widget to get the parameter value. It is _slower_ than accessing a global variable. On the other hand, it gives the user of your model the option of fiddling with the population slider while the model is running and have the model react to it in real time.
+
+The Widgets-to-Globals version uses the global directly:
+```
+to go
+  ask turtles [ if random 100 < 1 [ die ] ]
+  create-turtles (population - count turtles)
+end
+```
+
+It is a bit faster, but less flexible: since the value of the global variable has been set from the slider during `setup`, changes to the slider while the model runs won't be taken into account. If you don't care about that kind of interactivity, then Widgets-to-Globals is probably the way to go, especially if you are going to run a lot of experiments and care about speed.
 
 
 
