@@ -1,16 +1,62 @@
+You can use the extension in combination with [NetLogo's BehaviorSpace tool](http://ccl.northwestern.edu/netlogo/docs/behaviorspace.html). It may, however, require a bit of boiler plate code in order to do so. This is because, unlike "regular" NetLogo widgets, the extra widgets are not associated with global variables that you can ask BehaviorSpace to automatically vary. So if you want to use BehaviorSpace to vary some parameters, you will need to create global variables for these _in addition to_ the extra widgets that you may have defined. And you will need to somehow keep those synchronized.
+
+Hopefully, a small example will make this clearer.
+
+Let's suppose that you have a model with a _population_ parameter, that you set via a slider on an extra tab:
+```
+extensions [ xw ]
+
+to startup
+  xw:clear-all
+  xw:create-tab "t1"
+  xw:create-slider "population"
+end
+```
+
+As long as you don't care about BehaviorSpace, you can just use `xw:get` on that slider to get your _population_ value at startup:
+```
+to setup
+  create-turtles xw:get "population"
+end
+```
+
+Now what if you want to create a BehaviorSpace experiment that varies the population from, let's say, 1 to 100 turtles? Well, for that, you will need to create a `population` global _in addition to_ the slider that we've already created on the extra tab:
+```
+globals [ population ]
+```
+
+And then you can add `["population" 1 1 100]` as part of your experiment definition like you'd normally do. But that's not enough, because your `setup` procedure still uses `xw:get "population"` to get the value of your parameter, but NetLogo currently does not know that the `"population"` slider and the `population` global variable are supposed to be connected.
+
+You can approach this problem from two different directions.
+
+## Direction A: from globals to widgets
+
+In this scenario, you override the value of the widget with the value of the global, but _you only do this if you are running a BehaviorSpace experiment_. (When you are not running BehaviorSpace all your globals are automatically set to `0`, and you most probably _don't_ want to set all your widgets to `0`.)
 
 ```
-xw:ask xw:widgets with [ xw:kind != "NOTE" ] [
-  run (word "set " xw:key " " format xw:get xw:key)
-]
+to setup
+  create-turtles xw:get "population"
+end
+```
+
+## Direction B: from widgets to globals
+
+
+
+```
+to set-globals-from-widgets
+  xw:ask xw:widgets with [ xw:kind != "NOTE" ] [
+    run (word "set " xw:key " " format xw:get xw:key)
+  ]
+end
 ```   
 
 ```
-to-report format [ value ]
+to-report format-for-run [ value ]
   report ifelse-value is-string? value
     [ (word "\"" value "\"") ]
     [ ifelse-value is-list? value
-      [ reduce word (sentence "[" (map format value) "]") ]
+      [ reduce word (sentence "[" (map format-for-run value) "]") ]
       [ value ]
     ]
 end
