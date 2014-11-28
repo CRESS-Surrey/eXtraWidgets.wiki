@@ -60,6 +60,15 @@ end
 
 ## Pros and Cons
 
+You may have your own reasons from preferring one direction over another, but as far as I can see, it comes down to a trade-off between speed and what I'd call "interactivity".
+
+Both of those trade-offs only come into play if you're actually doing something with your parameters _during_ a run. To make this clear, let's add a trivial `go` procedure that give each turtle a 1% chance of dying and replace the dead ones:
+```
+to go
+  ask turtles [ if random 100 < 1 [ die ] ]
+  create-turtles (population - count turtles)
+end
+```
 
 
 ```
