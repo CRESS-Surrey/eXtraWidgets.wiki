@@ -124,10 +124,11 @@ to-report format-for-run [ value ]
 end
 ```
 The above code dynamically generates _strings_ like `"set alpha xw:get \"alpha\""` and _runs_ them using NetLogo's [`run`](http://ccl.northwestern.edu/netlogo/docs/dictionary.html#run) command. You'd call this in your setup procedure:
-
-  if behaviorspace-run-number = 0 [
-    set-globals-from-widgets
-  ]
+```
+if behaviorspace-run-number = 0 [
+  set-globals-from-widgets
+]
+```
 
 The example code uses all `xw:widgets`, but you may want to filter them, e.g., by excluding notes: `xw:widgets with [ xw:kind != "NOTE" ]`.
 
