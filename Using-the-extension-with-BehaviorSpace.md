@@ -110,7 +110,7 @@ But here is another way:
 ```
 to set-globals-from-widgets
   xw:ask xw:widgets [
-    run (word "set " xw:key " " format xw:get xw:key)
+    run (word "set " xw:key " " format-for-format xw:get xw:key)
   ]
 end
 
@@ -123,6 +123,25 @@ to-report format-for-run [ value ]
     ]
 end
 ```
-The above code dynamically generates _strings_ like `"set alpha xw:get \"alpha\""` and _runs_ them using NetLogo's [`run`](http://ccl.northwestern.edu/netlogo/docs/dictionary.html#run) command.
+The above code dynamically generates _strings_ like `"set alpha xw:get \"alpha\""` and _runs_ them using NetLogo's [`run`](http://ccl.northwestern.edu/netlogo/docs/dictionary.html#run) command. You'd call this in your setup procedure:
+
+  if behaviorspace-run-number = 0 [
+    set-globals-from-widgets
+  ]
 
 The example code uses all `xw:widgets`, but you may want to filter them, e.g., by excluding notes: `xw:widgets with [ xw:kind != "NOTE" ]`.
+
+To do it in the other direction, you'd have:
+```
+to set-widgets-from-globals
+  xw:ask xw:widgets [
+    run (word "xw:set \"" xw:key "\" " xw:key)
+  ]
+end
+```
+(Leaving `format-for-run` as it was.) You'd call it with:
+```
+if behaviorspace-run-number != 0 [
+  set-widgets-from-globals
+]
+```
