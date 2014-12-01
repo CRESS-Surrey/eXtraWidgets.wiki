@@ -14,3 +14,7 @@
 <tt>xw:set-<i>&lt;property&gt;</i></tt>
 `xw:widgets`
 `xw:with`
+
+---
+##### <tt>xw:ask [ <i>commands</i> ]</tt>
+---
