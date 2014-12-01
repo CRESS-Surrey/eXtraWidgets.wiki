@@ -1,4 +1,3 @@
-
 [`xw:ask`](#xwask)
 [`xw:clear-all`](#xwclear-all)
 [<tt>xw:create-<i>&lt;kind&gt;</i></tt>](#xwcreate-kind)
@@ -21,12 +20,16 @@
 - <tt>xw:ask <i>widget-key</i> [ <i>commands</i> ]</tt>
 - <tt>xw:ask <i>widget-keys</i> [ <i>commands</i> ]</tt>
 
-Asks one widget (identified by <tt><i>widget-key</i></tt>) or many widgets (identified by the list <tt><i>widget-keys</i></tt>) to run some <tt><i>commands</i></tt>. The commands are run in [the context](wiki/Widget-contexts) of each given widget.
+Asks one widget (identified by the string <tt><i>widget-key</i></tt>) or many widgets (identified by the list of strings <tt><i>widget-keys</i></tt>) to run some <tt><i>commands</i></tt>. The commands are run in [the context](wiki/Widget-contexts) of each given widget.
 
 ---
 ## xw:clear-all
 
 - `xw:clear-all`
+
+Removes all tabs and all widgets on them. As it stands now, this is the equivalent of `foreach xw:tabs xw:remove`, but `xw:clear-all` is shorter and makes the intent clearer. It could also potentially do more in the future (if containers other than tabs were added to the extension, for example).
+
+Note that NetLogo's [`clear-all`](http://ccl.northwestern.edu/netlogo/docs/dictionary.html#clear-all) command does _not_ clear the extra widgets and tabs.
 
 ---
 ## xw:create-<i>&lt;kind&gt;</i>
