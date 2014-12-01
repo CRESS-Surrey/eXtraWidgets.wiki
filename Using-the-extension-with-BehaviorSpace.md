@@ -1,8 +1,8 @@
-You can use the extension in combination with [NetLogo's BehaviorSpace tool](http://ccl.northwestern.edu/netlogo/docs/behaviorspace.html). It may, however, require a bit of boiler plate code in order to do so. This is because, unlike "regular" NetLogo widgets, the extra widgets are not associated with global variables that you can ask BehaviorSpace to automatically vary. So if you want to use BehaviorSpace to vary some parameters, you will need to create global variables for these _in addition to_ the extra widgets that you may have defined. And you will need to somehow keep those synchronized.
+You can use the extension in combination with [NetLogo's BehaviorSpace tool](http://ccl.northwestern.edu/netlogo/docs/behaviorspace.html). It may, however, require a bit of boilerplate code in order to do so. This is because, unlike "regular" NetLogo widgets, the extra widgets are not associated with global variables that you can ask BehaviorSpace to automatically vary. So if you want to use BehaviorSpace to vary some parameters, you will need to create global variables for these _in addition to_ the extra widgets that you may have defined. And you will need to somehow keep those synchronized.
 
 Hopefully, a small example will make this clearer.
 
-Let's suppose that you have a model with a _population_ parameter, that you set via a slider on an extra tab:
+Let's suppose that you have a model with a _population_ parameter, that you set via a slider on an extra tab. Here is the code for creating the interface:
 ```
 extensions [ xw ]
 
@@ -13,7 +13,7 @@ to startup
 end
 ```
 
-As long as you don't care about BehaviorSpace, you can just use `xw:get` on that slider to get your _population_ value at startup:
+As long as you don't care about BehaviorSpace, you can just use `xw:get` on that slider to get your _population_ value at setup:
 ```
 to setup
   clear-all
@@ -21,7 +21,7 @@ to setup
 end
 ```
 
-Now what if you want to create a BehaviorSpace experiment that varies the population from, let's say, 1 to 100 turtles? Well, for that, you will need to create a `population` global _in addition to_ the slider that we've already created on the extra tab:
+Now, what if you want to create a BehaviorSpace experiment that varies the population from, let's say, 1 to 100 turtles? Well, for that, you will need to create a `population` global _in addition to_ the slider that we've already created on the extra tab:
 ```
 globals [ population ]
 ```
@@ -62,7 +62,7 @@ end
 
 You may have your own reasons from preferring one direction over another, but as far as I can see, it comes down to a trade-off between speed and what I'd call "interactivity".
 
-Both of those trade-offs only come into play if you're actually doing something with your parameters _during_ a run. To make this clear, let's add a trivial `go` procedure that gives each turtle a 1% chance of dying and replaces the dead ones:
+Both of those trade-offs only come into play if you're actually doing something with your parameters _during_ a run. To make this clear, let's add a trivial `go` procedure that gives each turtle a 1% chance of dying and replaces the dead ones. Here's what it would look like when using the Globals-to-Widgets direction:
 ```
 to go
   ask turtles [ if random 100 < 1 [ die ] ]
@@ -70,7 +70,7 @@ to go
 end
 ```
 
-This is the Globals-to-Widgets version. It uses `xw:get` on the slider widget to get the parameter value. It is _slower_ than accessing a global variable. On the other hand, it gives the user of your model the option of fiddling with the population slider while the model is running and have the model react to it in real time.
+It uses `xw:get` on the slider widget to get the parameter value, which is _slower_ than accessing a global variable. On the other hand, it gives the user of your model the option of fiddling with the population slider while the model is running and have the model react to it in real time.
 
 The Widgets-to-Globals version uses the global variable directly:
 ```
