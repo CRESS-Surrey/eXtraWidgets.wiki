@@ -33,15 +33,31 @@
 - <tt>xw:create-<i>&lt;kind&gt;</i> [ <i>commands</i> ]</tt>
 
 ---
-### <tt>xw:export <i>filename</i></tt>
+## xw:export
+
+- <tt>xw:export <i>filename</i></tt>
+
 ---
-### <tt>xw:get <i>property</i></tt>
+## xw:get
+
+- <tt>xw:get <i>property</i></tt>
+
 ---
-### <tt>xw:import <i>filename</i></tt>
+## xw:import
+
+- <tt>xw:import <i>filename</i></tt>
+
 ---
-### <tt>xw:<i>&lt;kinds&gt;</i></tt>
+## xw:<i>&lt;kinds&gt;</i>
+
+- <tt>xw:<i>&lt;kinds&gt;</i></tt>
+
 ---
-### `xw:of`
+## xw:of
+
+- <tt>[ <i>reporter</i> ] xw:of <i>widget</i>
+- <tt>[ <i>reporter</i> ] xw:of <i>widgets</i>
+
 ---
 ### <tt>xw:<i>&lt;property&gt;</i></tt>
 ---
