@@ -37,12 +37,16 @@ Note that NetLogo's [`clear-all`](http://ccl.northwestern.edu/netlogo/docs/dicti
 - <tt>xw:create-<i>&lt;kind&gt;</i></tt>
 - <tt>xw:create-<i>&lt;kind&gt;</i> [ <i>commands</i> ]</tt>
 
-Creates a widget of the specified kind. It can be one [the widget kinds bundled with the extension](Bundled-Widget-Kinds) or [a widget kind potentially developed by a third party](Developing-Extra-Widget-Kinds). If <tt><i>commands</i></tt> are provided, they will be run in [the context](Widget-contexts) of the newly created widget.
+Creates a widget of the specified kind. It can be one [the widget kinds bundled with the extension](Bundled-Widget-Kinds) or [a widget kind potentially developed by a third party](Developing-Extra-Widget-Kinds).
+
+If <tt><i>commands</i></tt> are provided, they will be run in [the context](Widget-contexts) of the newly created widget.
 
 ---
 ## xw:export
 
 - <tt>xw:export <i>filename</i></tt>
+
+Exports the all properties of all extra tabs and widgets to a [JSON](http://www.json.org/) formatted text file that can later be re-imported with [`xw:import`](#xwimport).
 
 ---
 ## xw:get
