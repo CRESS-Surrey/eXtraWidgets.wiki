@@ -1,49 +1,15 @@
-***
+<tt>xw:create-<i>&lt;kind&gt;</i></tt>
+<tt>xw:set-<i>&lt;property&gt;</i></tt>
+<tt>xw:<i>&lt;property&gt;</i></tt>
 
-## xw:version
-
-`xw:version`
-
-***
-
-## xw:add
-
-`xw:add` _widget-key_ _property-list_
-
-***
-
-## xw:remove
-
-`xw:remove` _widget-key_
-
-***
-
-## xw:get
-
-`xw:get` _property-key_ _widget-key_
-
-***
-
-## xw:set
-
-`xw:set` _property-key_ _widget-key_ _property-value_
-
-***
-
-## xw:widget-keys
-
-`xw:widget-keys`
-
-***
-
-## xw:property-keys
-
-`xw:property-keys` _widget-key_
-
-***
-
-## xw:properties
-
-`xw:properties`
-
-***
+`xw:ask`
+`xw:of`
+`xw:with`
+`xw:get`
+`xw:set`
+`xw:remove`
+`xw:widgets`
+`xw:clear-all`
+`xw:export`
+`xw:import`
+`xw:select-tab`
