@@ -1,11 +1,10 @@
-Just like colors in NetLogo, colors used in the extension can be represented by either a number in the 0 to 140 range, an RGB list or an RGBA list. If you haven't already done so, please read the [**Colors** section of the NetLogo programming guide](http://ccl.northwestern.edu/netlogo/docs/programming.html#colors).
+Just like colors in NetLogo, colors used in the extension can be represented by either a number in the 0 to 140 range, an RGB list or an RGBA list. You can usually ignore this when working with the extension (or NetLogo, for that matter), but it can sometimes be useful to have a deeper understanding. If you haven't already done so, please read the [**Colors** section of the NetLogo programming guide](http://ccl.northwestern.edu/netlogo/docs/programming.html#colors).
 
 One crucial thing to understand is that the set of colors expressible by numbers in NetLogo's 0 to 140 color range is a _subset_ of all possible colors expressible by RGB lists. Some colors are expressible by both a number and a list, but others are only expressible by a list.
 
 Having two ways to represent colors is not ideal, but it is an acceptable trade-off. Colors-as-lists are more flexible, but colors-as-numbers are much easier to use. In most cases, this cohabitation is unproblematic. Problems arise, however, if you start trying to compare the two...
 
 Let's say we create three red turtles:
-
 ```
 observer> ca
 observer> crt 3 [ set color red ]
@@ -53,3 +52,10 @@ Hey! Still all numbers! Which means we can do:
 observer> show xw:sliders xw:with [ xw:color = red ]
 observer: ["s1" "s2" "s3"]
 ```
+Now let's try with a slightly different shade of red, `[215 50 40]` instead of `[215 50 41]`:
+```
+observer> xw:ask one-of xw:sliders [ xw:set-color [215 50 40] ]
+observer> show [ xw:color ] xw:of xw:sliders
+observer: [15 [215 50 40 255] 15]
+```
+NetLogo cannot represented this particular shade of red in it's colors-as-numbers space, so we store it as a list instead. But what's this `255` number tacked on at the end? It's the "alpha" value: the opacity of the color. `255` means that the color is fully opaque. (`0` would mean it's completely transparent.) The extension always uses RGBA lists (red/green/blue/alpha), even if the color is fully opaque. Again, this helps with comparisons: the RGB list `[215 50 40]` and the RGBA list `[215 50 40 255]` represent the same color, and always storing colors-as-lists as RGBA lists makes that obvious.
