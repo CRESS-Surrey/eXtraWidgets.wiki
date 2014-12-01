@@ -21,6 +21,8 @@
 - <tt>xw:ask <i>widget-key</i> [ <i>commands</i> ]</tt>
 - <tt>xw:ask <i>widget-keys</i> [ <i>commands</i> ]</tt>
 
+Asks one widget (identified by <tt><i>widget-key</i></tt>) or many widgets (identified by the list <tt><i>widget-keys</i></tt>) to run some <tt><i>commands</i></tt>. The commands are run in [the context](wiki/Widget-contexts) of each given widget.
+
 ---
 ## xw:clear-all
 
