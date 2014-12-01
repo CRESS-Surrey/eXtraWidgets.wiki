@@ -1,3 +1,5 @@
 The semantics of widget manipulation in the eXtraWidgets extension are very much inspired by the semantics of agent manipulation in NetLogo.
 
 Just like you can [`ask`](http://ccl.northwestern.edu/netlogo/docs/dictionary.html#ask) turtles, patches and links to run commands, you can [`xw:ask`](wiki/Primitives#xwask) widgets to run commands. Just like you can use [`of`](http://ccl.northwestern.edu/netlogo/docs/dictionary.html#of) to extract information from an agent or agentset, you can use [`xw:of`](wiki/Primitives#xwof) to do the same with widgets. Finally, just like [`with`](http://ccl.northwestern.edu/netlogo/docs/dictionary.html#with) can be used to filter an agentset, [`xw:with`](wiki/Primitives#xwwith) can be used to filter a list of widget keys.
+
+All three primitives use code blocks: a command block for [`xw:ask`](wiki/Primitives#xwask) and reporter blocks for [`xw:of`](wiki/Primitives#xwof) and [`xw:with`](wiki/Primitives#xwwith). The important thing to understand is that each of these code blocks introduce a new "widget context".
