@@ -59,9 +59,19 @@
 - <tt>[ <i>reporter</i> ] xw:of <i>widgets</i>
 
 ---
-### <tt>xw:<i>&lt;property&gt;</i></tt>
+## xw:<i>&lt;property&gt;</i>
+
+- <tt>xw:<i>&lt;property&gt;</i></tt>
+
 ---
-### `xw:remove`
+## xw:remove
+
+- <tt>xw:remove <i>widget</i></tt>
+
+If you want to remove multiple widgets at once, you can use this primitive in combination with [`foreach`](http://ccl.northwestern.edu/netlogo/docs/dictionary.html#foreach). For example, to remove all widgets, but keep the tabs:
+
+    foreach xw:widgets xw:remove
+
 ---
 ### `xw:select-tab`
 ---
