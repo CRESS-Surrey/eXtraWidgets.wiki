@@ -104,6 +104,8 @@ Sets the value of the default property for the widget identified by the string <
 
 The default property can be different (or even undefined) from one widget kind to another, but it is usually the one that you would consider to be the "value" of the widget, i.e. `value` for a slider, `selected-item` for a chooser, `selected?` for a checkbox, etc. Please refer to [the widget kinds bundled with the extension](Bundled-Widget-Kinds) to learn about their default properties.
 
+Note that, unlike the [<tt>xw:set-<i>&lt;property&gt;</i></tt>](#xwset-property) setter primitives, `xw:set` does _not_ operate in a widget context (which is why you need to specify a <tt><i>widget-key</i></tt>).
+
 ---
 ## xw:set-<i>&lt;property&gt;</i>
 
