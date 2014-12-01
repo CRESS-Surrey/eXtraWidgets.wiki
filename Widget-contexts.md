@@ -1,0 +1,3 @@
+The semantics of widget manipulation in the eXtraWidgets extension are very much inspired by the semantics of agent manipulation in NetLogo.
+
+Just like you can [`ask`](http://ccl.northwestern.edu/netlogo/docs/dictionary.html#ask) turtles, patches and links to run commands, you can [`xw:ask`](https://github.com/nicolaspayette/eXtraWidgets/wiki/Primitives#xwask) widgets to run commands. Just like you can use [`of`](http://ccl.northwestern.edu/netlogo/docs/dictionary.html#of) to extract information from an agent or agentset, you can use [`xw:of`](https://github.com/nicolaspayette/eXtraWidgets/wiki/Primitives#xwof) to do the same with widgets.
