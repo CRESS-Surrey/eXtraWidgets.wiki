@@ -11,8 +11,7 @@ Suppose that you create a tab with three sliders on it:
     to startup
       xw:clear-all
       xw:create-tab "t1"
-      let my-sliders ["alpha" "beta" "gamma"]
-      foreach my-sliders [
+      foreach ["alpha" "beta" "gamma"] [
         xw:create-slider ? [
           xw:set-color one-of base-colors
           xw:set-label xw:key
@@ -34,6 +33,8 @@ You would do the same thing for `"gamma"`, setting its `y` property relative to 
 
 By the way, if you had many different sliders (or other widgets) that you wanted to lay out this way, you could generalize this pattern to something like:
 
-    (foreach (but-last my-sliders) (but-first my-sliders) [
+    (foreach (but-last xw:sliders) (but-first xw:sliders) [
       xw:ask ?2 [ xw:set-y [ xw:y + xw:height + 10 ] xw:of ?1 ]
     ])
+
+(Note that we've used the `xw:sliders` reporter to list all our sliders. It worked for us because [<tt>xw:<i>&lt;kinds&gt;</i></tt>](wiki/Primitives#xwkinds) reporters like `xw:sliders` always list widgets in alphabetical order and that happened to be the order we wanted. In a real-life model, though, it is unlikely to be the case, so you may have to create a list where you explicitly place your widgets in the order you want them.)
