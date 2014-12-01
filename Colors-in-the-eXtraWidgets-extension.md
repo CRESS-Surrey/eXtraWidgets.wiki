@@ -32,3 +32,24 @@ observer> show turtles with [ color = red ]
 observer: (agentset, 2 turtles)
 ```
 The above command shows the turtles for which the color red is stored as the number `15` and excludes the turtle for which the color red is stored as the `[215 50 41]` list.
+
+To get around this problem, the eXtraWidgets extension treats colors _slightly_ differently: when trying to store a color as a list, it will use the equivalent number instead _if there is one_.
+
+To see how this works, let's create three red sliders:
+```
+observer> xw:create-tab "t1"
+observer> foreach ["s1" "s2" "s3"] [ xw:create-slider ? [ xw:set-color red ] ]
+observer> show [ xw:color ] xw:of xw:sliders
+observer: [15 15 15]
+```
+Now let's try to set the color of one of those to the list representation of the color red, `[215 50 41]`:
+```
+observer> xw:ask one-of xw:sliders [ xw:set-color [215 50 41] ]
+observer> show [ xw:color ] xw:of xw:sliders
+observer: [15 15 15]
+```
+Hey! Still all numbers! Which means we can do:
+```
+observer> show xw:sliders xw:with [ xw:color = red ]
+observer: ["s1" "s2" "s3"]
+```
