@@ -21,3 +21,6 @@ end
 ```
 
 Here, we are using NetLogo's [`foreach`](http://ccl.northwestern.edu/netlogo/docs/dictionary.html#foreach) command to avoid repeating ourselves three times. Inside the `foreach` block, the `?` character stands, in turn, for each member of the list `["alpha" "beta" "gamma"]`, so we create a new slider for each of these three keys. The `xw:create-slider` statement is followed by a command block that introduces a new widget context, where getters and setters will operate on the widget that is being created. The `xw:set-color one-of base-colors` statement will thus set the color of that particular widget to a random color amongst NetLogo's base colors. The `xw:set-label xw:key` statement uses both a setter (`xw:set-label`) and a getter (`xw:key`) to set the label of that widget to the key of that widget.
+
+    xw:ask "beta" [ xw:set-y [ xw:y + xw:height + 10 ] xw:of "alpha" ]
+    xw:ask "gamma" [ xw:set-y [ xw:y + xw:height + 10 ] xw:of "beta" ]
