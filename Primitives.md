@@ -1,5 +1,5 @@
 
-[`xw:ask`]()
+[`xw:ask`](xwask)
 [`xw:clear-all`]()
 [<tt>xw:create-<i>&lt;kind&gt;</i></tt>]()
 [`xw:export`]()
