@@ -1,0 +1,34 @@
+Just like colors in NetLogo, colors used in the extension can be represented by either a number in the 0 to 140 range, an RGB list or an RGBA list. If you haven't already done so, please read the [**Colors** section of the NetLogo programming guide](http://ccl.northwestern.edu/netlogo/docs/programming.html#colors).
+
+One crucial thing to understand is that the set of colors expressible by numbers in NetLogo's 0 to 140 color range is a _subset_ of all possible colors expressible by RGB lists. Some colors are expressible by both a number and a list, but others are only expressible by a list.
+
+Having two ways to represent colors is not ideal, but it is an acceptable trade-off. Colors-as-lists are more flexible, but colors-as-numbers are much easier to use. In most cases, this cohabitation is unproblematic. Problems arise, however, if you start trying to compare the two...
+
+Let's say we create three red turtles:
+
+```
+observer> ca
+observer> crt 3 [ set color red ]
+observer> show [ color ] of turtles
+observer: [15 15 15]
+```
+
+`red` in NetLogo is just a constant for the number 15, so we get colors-as-numbers for our turtles.
+
+Now let's find out what the RGB list is for the color `red` using NetLogo's [`extract-rgb`](http://ccl.northwestern.edu/netlogo/docs/dictionary.html#extract-rgb) reporter:
+```
+observer> show extract-rgb red
+observer: [215 50 41]
+```
+OK. Let's use that as the color of one of our turtles:
+```
+observer> ask one-of turtles [ set color [215 50 41] ]
+observer> show [ color ] of turtles
+observer: [15 15 [215 50 41]]
+```
+All are still exactly the same color, and they are shown as such in the view, but one of them is now different from the others: its color is stored as a list. And if you ask NetLogo for the `red` turtles, it won't be included:
+```
+observer> show turtles with [ color = red ]
+observer: (agentset, 2 turtles)
+```
+The above command shows the turtles for which the color red is stored as the number `15` and excludes the turtle for which the color red is stored as the `[215 50 41]` list.
