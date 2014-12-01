@@ -16,5 +16,43 @@
 [`xw:with`]()
 
 ---
-##### <tt>xw:ask [ <i>commands</i> ]</tt>
+## xw:ask
+
+- <tt>xw:ask <i>widget</i> [ <i>commands</i> ]</tt>
+- <tt>xw:ask <i>widgets</i> [ <i>commands</i> ]</tt>
+
 ---
+## xw:clear-all
+
+- `xw:clear-all`
+
+---
+## xw:create-<i>&lt;kind&gt;</i>
+
+- <tt>xw:create-<i>&lt;kind&gt;</i></tt>
+- <tt>xw:create-<i>&lt;kind&gt;</i> [ <i>commands</i> ]</tt>
+
+---
+### <tt>xw:export <i>filename</i></tt>
+---
+### <tt>xw:get <i>property</i></tt>
+---
+### <tt>xw:import <i>filename</i></tt>
+---
+### <tt>xw:<i>&lt;kinds&gt;</i></tt>
+---
+### `xw:of`
+---
+### <tt>xw:<i>&lt;property&gt;</i></tt>
+---
+### `xw:remove`
+---
+### `xw:select-tab`
+---
+### `xw:set`
+---
+### <tt>xw:set-<i>&lt;property&gt;</i></tt>
+---
+### `xw:widgets`
+---
+### `xw:with`
