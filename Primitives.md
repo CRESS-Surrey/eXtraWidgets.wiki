@@ -57,6 +57,8 @@ Reports the value of the default property for the widget identified by the strin
 
 The default property can be different (or even undefined) from one widget kind to another, but it is usually the one that you would consider to be the "value" of the widget, i.e. `value` for a slider, `selected-item` for a chooser, `selected?` for a checkbox, etc. Please refer to [the widget kinds bundled with the extension](Bundled-Widget-Kinds) to learn about their default properties.
 
+Note that, unlike the [<tt>xw:<i>&lt;property&gt;</i></tt>](#xwproperty) getter primitives, `xw:get` does _not_ operate in a widget context (which is why you need to specify a <tt><i>widget-key</i></tt>).
+
 ---
 ## xw:import
 
