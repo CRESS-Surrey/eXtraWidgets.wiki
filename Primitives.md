@@ -1,15 +1,16 @@
-<tt>xw:create-<i>&lt;kind&gt;</i></tt>
-<tt>xw:set-<i>&lt;property&gt;</i></tt>
-<tt>xw:<i>&lt;property&gt;</i></tt>
 
 `xw:ask`
-`xw:of`
-`xw:with`
-`xw:get`
-`xw:set`
-`xw:remove`
-`xw:widgets`
 `xw:clear-all`
+<tt>xw:create-<i>&lt;kind&gt;</i></tt>
 `xw:export`
+`xw:get`
 `xw:import`
+<tt>xw:<i>&lt;kinds&gt;</i></tt>
+`xw:of`
+<tt>xw:<i>&lt;property&gt;</i></tt>
+`xw:remove`
 `xw:select-tab`
+`xw:set`
+<tt>xw:set-<i>&lt;property&gt;</i></tt>
+`xw:widgets`
+`xw:with`
