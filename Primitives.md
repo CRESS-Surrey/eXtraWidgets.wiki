@@ -51,7 +51,11 @@ Exports the all properties of all extra tabs and widgets to a [JSON](http://www.
 ---
 ## xw:get
 
-- <tt>xw:get <i>property</i></tt>
+- <tt>xw:get <i>widget-key</i></tt>
+
+Reports the value of the default property for the widget identified by the string <tt><i>widget-key</i></tt>.
+
+The default property can be different (or even undefined) from one widget kind to another, but it is usually the one that you would consider to be the "value" of the widget, i.e. `value` for a slider, `selected-item` for a chooser, `selected?` for a checkbox, etc. Please refer to [the widget kinds bundled with the extension](Bundled-Widget-Kinds) to learn about their default properties.
 
 ---
 ## xw:import
@@ -92,7 +96,11 @@ If you want to remove multiple widgets at once, you can use this primitive in co
 ---
 ## xw:set
 
-- <tt>xw:set <i>value</i></tt>
+- <tt>xw:set <i>widget-key value</i></tt>
+
+Sets the value of the default property for the widget identified by the string <tt><i>widget-key</i></tt> to <tt><i>value</i></tt>.
+
+The default property can be different (or even undefined) from one widget kind to another, but it is usually the one that you would consider to be the "value" of the widget, i.e. `value` for a slider, `selected-item` for a chooser, `selected?` for a checkbox, etc. Please refer to [the widget kinds bundled with the extension](Bundled-Widget-Kinds) to learn about their default properties.
 
 ---
 ## xw:set-<i>&lt;property&gt;</i>
