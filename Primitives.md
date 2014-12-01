@@ -20,7 +20,7 @@
 - <tt>xw:ask <i>widget-key</i> [ <i>commands</i> ]</tt>
 - <tt>xw:ask <i>widget-keys</i> [ <i>commands</i> ]</tt>
 
-Asks one widget (identified by the string <tt><i>widget-key</i></tt>) or many widgets (identified by the list of strings <tt><i>widget-keys</i></tt>) to run some <tt><i>commands</i></tt>. The commands are run in [the context](wiki/Widget-contexts) of each given widget.
+Asks one widget (identified by the string <tt><i>widget-key</i></tt>) or many widgets (identified by the list of strings <tt><i>widget-keys</i></tt>) to run some <tt><i>commands</i></tt>. The commands are run in [the context](Widget-contexts) of each given widget.
 
 ---
 ## xw:clear-all
@@ -37,7 +37,7 @@ Note that NetLogo's [`clear-all`](http://ccl.northwestern.edu/netlogo/docs/dicti
 - <tt>xw:create-<i>&lt;kind&gt;</i></tt>
 - <tt>xw:create-<i>&lt;kind&gt;</i> [ <i>commands</i> ]</tt>
 
-Creates a widget of the specified kind. It can be one [the widget kinds bundled with the extension](wiki/Bundled-Widget-Kinds) or [a widget kind potentially developed by a third party](Developing-Extra-Widget-Kinds). If <tt><i>commands</i></tt> are provided, they will be run in [the context](wiki/Widget-contexts) of the newly created widget.
+Creates a widget of the specified kind. It can be one [the widget kinds bundled with the extension](Bundled-Widget-Kinds) or [a widget kind potentially developed by a third party](Developing-Extra-Widget-Kinds). If <tt><i>commands</i></tt> are provided, they will be run in [the context](Widget-contexts) of the newly created widget.
 
 ---
 ## xw:export
