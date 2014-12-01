@@ -59,3 +59,21 @@ observer> show [ xw:color ] xw:of xw:sliders
 observer: [15 [215 50 40 255] 15]
 ```
 NetLogo cannot represented this particular shade of red in it's colors-as-numbers space, so we store it as a list instead. But what's this `255` number tacked on at the end? It's the "alpha" value: the opacity of the color. `255` means that the color is fully opaque. (`0` would mean it's completely transparent.) The extension always uses RGBA lists (red/green/blue/alpha), even if the color is fully opaque. Again, this helps with comparisons: the RGB list `[215 50 40]` and the RGBA list `[215 50 40 255]` represent the same color, and always storing colors-as-lists as RGBA lists makes that obvious.
+
+One possible downside of our approach is that you cannot be sure that colors that you put in as lists will still be lists when you get them back. To get around this, you can use the following reporter:
+```
+to-report extract-rbga [ c ]
+  if is-number? c [ report lput 255 extract-rgb c ]
+  if is-list? c [
+    if length c = 3 [ report lput 255 c ]
+    if length c = 4 [ report c ]
+    error (word "Expected a list of size 3 or 4 but got " c " instead.")
+  ]
+  error (word "Expected a number or a list but got " c " instead.")
+end
+```
+We can use it to extract all colors from our previous example as RGBA lists:
+```
+observer> show [ extract-rbga xw:color ] xw:of xw:sliders
+observer: [[215 50 41 255] [215 50 40 255] [215 50 41 255]]
+```
