@@ -37,7 +37,7 @@ Note that NetLogo's [`clear-all`](http://ccl.northwestern.edu/netlogo/docs/dicti
 - <tt>xw:create-<i>&lt;kind&gt;</i></tt>
 - <tt>xw:create-<i>&lt;kind&gt;</i> [ <i>commands</i> ]</tt>
 
-Creates a widget of the specified kind. It can be one [the widget kinds bundled with the extension](wiki/Bundled-Widget-Kinds) or [a widget kind potentially provided by a third party](wiki/Developping-Extra-Widget-Kinds). If <tt><i>commands</i></tt> are provided, they will be run in [the context](wiki/Widget-contexts) of the newly created widget.
+Creates a widget of the specified kind. It can be one [the widget kinds bundled with the extension](wiki/Bundled-Widget-Kinds) or [a widget kind potentially developed by a third party](wiki/Developing-Extra-Widget-Kinds). If <tt><i>commands</i></tt> are provided, they will be run in [the context](wiki/Widget-contexts) of the newly created widget.
 
 ---
 ## xw:export
