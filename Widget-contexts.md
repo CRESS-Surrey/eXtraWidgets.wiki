@@ -11,7 +11,8 @@ Suppose that you create a tab with three sliders on it:
     to startup
       xw:clear-all
       xw:create-tab "t1"
-      foreach ["s1" "s2" "s3"] [
+      let my-sliders ["alpha" "beta" "gamma"]
+      foreach my-sliders [
         xw:create-slider ? [
           xw:set-color one-of base-colors
           xw:set-label xw:key
@@ -21,16 +22,18 @@ Suppose that you create a tab with three sliders on it:
 
 Here, we are using NetLogo's [`foreach`](http://ccl.northwestern.edu/netlogo/docs/dictionary.html#foreach) command to avoid repeating ourselves three times. Inside the `foreach` block, the `?` character stands, in turn, for each member of the list `["alpha" "beta" "gamma"]`, so we create a new slider for each of these three keys. The `xw:create-slider` statement is followed by a command block that introduces a new widget context, where getters and setters will operate on the widget that is being created. The `xw:set-color one-of base-colors` statement will thus set the color of that particular widget to a random color amongst NetLogo's base colors. The `xw:set-label xw:key` statement uses both a setter (`xw:set-label`) and a getter (`xw:key`) to set the label of that widget to the key of that widget.
 
-Widget contexts can also be nested. You may have noticed that the `startup` procedure shown above creates all three sliders on top of one another. You could, of course, remedy to this by setting the `y` property of `"s2"` and `"s3"` to an appropriate absolute value, but it may be wiser to position them _relative_ to the widget above them. This way, if you change the position of `"s1"` (e.g., `xw:ask "s1" [ xw:set-y 100 ]`), `"s2"` and `"s3"` will automatically be moved as well. Here is how to do it for `"s2"`:
+Widget contexts can also be nested. You may have noticed that the `startup` procedure shown above creates all three sliders on top of one another. You could, of course, remedy to this by setting the `y` property of `"s2"` and `"s3"` to an appropriate absolute value, but it may be wiser to position them _relative_ to the widget above them. Here is how to do it for `"s2"`:
 
-    xw:ask "s2" [ xw:set-y [ xw:y + xw:height + 10 ] xw:of "s1" ]
+    xw:ask "beta" [ xw:set-y [ xw:y + xw:height + 10 ] xw:of "alpha" ]
 
-You would do the same thing for `"s3"`, setting its `y` property relative to the bottom of `"s2"`:
+Notice the two nested code blocks. The first one is introduced by `xw:ask` and puts us in the context of `"beta"`, so `xw:set-y` will set the `y` property of `"beta"`. The inner code block, introduced with `xw:of`, puts us in the context of `"alpha"` instead, so the `xw:y + xw:height + 10` expression reports a `y` coordinate that is 10 points below the bottom of `"alpha"` (and this is where we place the top of `"beta"`, using `xw:set-y`).
 
-    xw:ask "s3" [ xw:set-y [ xw:y + xw:height + 10 ] xw:of "s2" ]
+You would do the same thing for `"gamma"`, setting its `y` property relative to the bottom of `"beta"`:
+
+    xw:ask "gamma" [ xw:set-y [ xw:y + xw:height + 10 ] xw:of "beta" ]
 
 By the way, if you had many different sliders (or other widgets) that you wanted to lay out this way, you could generalize this pattern to something like:
 
-    (foreach (but-last xw:sliders) (but-first xw:sliders) [
+    (foreach (but-last my-sliders) (but-first my-sliders) [
       xw:ask ?2 [ xw:set-y [ xw:y + xw:height + 10 ] xw:of ?1 ]
     ])
