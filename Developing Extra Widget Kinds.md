@@ -1,4 +1,6 @@
-This is the documentation about the architecture of the plugin and the extension. People wanting to develop new widgets should not really need to know this. They can refer instead to [the developer documentation](Developing-Extra-Widget-Kinds).
+## Architecture
+
+The eXtraWidget architecture is fairly modular. Complete understanding of it is not strictly required for developing new kinds of widgets, but it can't hurt to have an overview.
 
 Here is the dependency diagram:
 
@@ -10,3 +12,10 @@ All new widget kinds should only depend on the `api` JAR. Ideally, `api` would h
 
 The point of having separate modules for `core` and `xw` (the latter being the extension itself) is that, in theory, the extension is only one of the possible ways to manipulate extra widgets. We could envision a plugin that would manipulate all widgets through the GUI. This plugin would depend on `core` and could co-exist with the extension while remaining independent from it.
 
+## Widget Kinds
+
+As you can see from [the source code of various widget kinds bundled with the extension](https://github.com/nicolaspayette/eXtraWidgets/tree/master/xw/widgets), you need to define at least two classes to create a new widget kind:
+
+- a class that extends `uk.ac.surrey.xw.api.WidgetKind`.
+
+- a class that extends `uk.ac.surrey.xw.api.ExtraWidget`
