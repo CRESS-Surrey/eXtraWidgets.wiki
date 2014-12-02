@@ -1,1 +1,0 @@
-This will be the documentation for people wanting to develop new widgets for the plugin.
