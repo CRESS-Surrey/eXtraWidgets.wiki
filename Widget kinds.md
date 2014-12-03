@@ -25,7 +25,7 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 --- | --- | ---
 `xw:create-button` | `xw:buttons` | None
 
-[Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Default
+Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Default
 --- | --- | --- | --- | ---
 [Color](Properties#Color) | `xw:color` | `xw:set-color` | [Color](Colors) | `[188 188 230 255]`
 [Commands](Properties#Commands) | `xw:commands` | `xw:commands` | String | `""`
