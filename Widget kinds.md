@@ -9,14 +9,14 @@ A tab is not a widget _per se_ (and not included in the list reported by [`xw:wi
 --- | --- | ---
 `xw:create-tab` | `xw:tabs` | None
 
-[Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Default
---- | --- | --- | --- | ---
-`xw:color` | `xw:set-color` | [Color](Colors) | `white`
-`xw:enabled?` | `xw:set-enabled?` | Boolean | `true`
-`xw:key` | None | String | n/a
-`xw:kind` | None | String | `"TAB"`
-`xw:order` | `xw:set-order` | Number | `0`
-`xw:title` | `xw:set-title` | String | `""`
+Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Default
+--- | --- | --- | --- | --- | ---
+[Color](Properties#Color) | `xw:color` | `xw:set-color` | [Color](Colors) | `white`
+[Enabled](Properties#Enabled) | `xw:enabled?` | `xw:set-enabled?` | Boolean | `true`
+[Key](Properties#Key) | `xw:key` | None | String | n/a
+[Kind](Properties#Kind) | `xw:kind` | None | String | `"TAB"`
+[Order](Properties#Order) | `xw:order` | `xw:set-order` | Number | `0`
+[Title](Properties#Title) | `xw:title` | `xw:set-title` | String | `""`
 
 ---
 ## Button
@@ -27,20 +27,20 @@ A tab is not a widget _per se_ (and not included in the list reported by [`xw:wi
 
 [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Default
 --- | --- | --- | --- | ---
-`xw:color` | `xw:set-color` | [Color](Colors) | `[188 188 230 255]`
-`xw:commands` | `xw:commands` | String | `""`
-`xw:enabled?` | `xw:set-enabled?` | Boolean | `true`
-`xw:height` | `xw:set-height` | Number | `25`
-`xw:hidden?` | `xw:hidden?` | Boolean | `false`
-`xw:key` | None | String | n/a
-`xw:kind` | None | String | `"BUTTON"`
-`xw:label` | `xw:set-label` | String | `""`
-`xw:tab` | `xw:set-tab` | String | Last created tab
-`xw:text-color` | `xw:set-text-color` | [Color](Colors) | `black`
-`xw:text-size` | `xw:set-text-size` | Number | `12`
-`xw:width` | `xw:set-width` | Number | `150`
-`xw:x` | `xw:set-x` | Number | `10`
-`xw:y` | `xw:set-y` | Number | `10`
+[Color](Properties#Color) | `xw:color` | `xw:set-color` | [Color](Colors) | `[188 188 230 255]`
+[Commands](Properties#Commands) | `xw:commands` | `xw:commands` | String | `""`
+[Enabled](Properties#Enabled) | `xw:enabled?` | `xw:set-enabled?` | Boolean | `true`
+[Height](Properties#Height) | `xw:height` | `xw:set-height` | Number | `25`
+[Hidden](Properties#Hidden) | `xw:hidden?` | `xw:hidden?` | Boolean | `false`
+[Key](Properties#Key) | `xw:key` | None | String | n/a
+[Kind](Properties#Kind) | `xw:kind` | None | String | `"BUTTON"`
+[Label](Properties#Label) | `xw:label` | `xw:set-label` | String | `""`
+[Tab](Properties#Tab) | `xw:tab` | `xw:set-tab` | String | Last created tab
+[Text color](Properties#Text-color) | `xw:text-color` | `xw:set-text-color` | [Color](Colors) | `black`
+[Text size](Properties#Text-size) | `xw:text-size` | `xw:set-text-size` | Number | `12`
+[Width](Properties#Width) | `xw:width` | `xw:set-width` | Number | `150`
+[X](Properties#X) | `xw:x` | `xw:set-x` | Number | `10`
+[Y](Properties#Y) | `xw:y` | `xw:set-y` | Number | `10`
 
 ---
 ## Checkbox
