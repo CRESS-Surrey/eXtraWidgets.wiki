@@ -32,7 +32,9 @@ to startup
 end
 ```
 
-Note that we are [creating the interface at startup](Creating-your-interface-at-startup). Here is the result on Linux:
+Note that we are [creating the interface at startup](Creating-your-interface-at-startup).
+
+Here is the result on Linux:
 
 ![](https://github.com/nicolaspayette/eXtraWidgets/blob/master/doc/dynamic-gen-header.png)
 
