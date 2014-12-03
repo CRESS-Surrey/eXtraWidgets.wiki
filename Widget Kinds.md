@@ -1,3 +1,4 @@
+Those are the widget kinds that are bundled with the extension. Other kinds [could also be added](Developing-Extra-Widget-Kinds).
 
 ---
 ## Tab
