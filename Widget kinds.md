@@ -24,7 +24,7 @@ A tab is not a widget _per se_ (and not included in the list reported by [`xw:wi
 
 [Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds)
 --- | ---
-`xw:create-tab` | `xw:tabs`
+`xw:create-button` | `xw:buttons`
 
 [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Default
 --- | --- | --- | --- | ---
@@ -38,6 +38,14 @@ A tab is not a widget _per se_ (and not included in the list reported by [`xw:wi
 
 ---
 ## Checkbox
+
+[Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds)
+--- | ---
+`xw:create-checkbox` | `xw:checkboxes`
+
+[Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Default
+--- | --- | --- | --- | ---
+
 
 ---
 ## Chooser
