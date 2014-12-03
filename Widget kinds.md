@@ -5,9 +5,9 @@ Those are the widget kinds that are bundled with the extension. Other kinds [cou
 
 A tab is not a widget _per se_ (and not included in the list reported by [`xw:widgets`](Primitives#xwwidgets)), but it is mostly manipulated in the same way.
 
-[Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds)
---- | ---
-`xw:create-tab` | `xw:tabs`
+[Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
+--- | --- | ---
+`xw:create-tab` | `xw:tabs` | None
 
 [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Default
 --- | --- | --- | --- | ---
@@ -21,9 +21,9 @@ A tab is not a widget _per se_ (and not included in the list reported by [`xw:wi
 ---
 ## Button
 
-[Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds)
---- | ---
-`xw:create-button` | `xw:buttons`
+[Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
+--- | --- | ---
+`xw:create-button` | `xw:buttons` | None
 
 [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Default
 --- | --- | --- | --- | ---
