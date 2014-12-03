@@ -34,7 +34,7 @@ end
 
 Note that we are [creating the interface at startup](Creating-your-interface-at-startup). Here is the result on Linux:
 
-![dynamic-gen-header.png](https://github.com/nicolaspayette/eXtraWidgets/blob/master/doc/dynamic-gen-header.png)
+![](https://github.com/nicolaspayette/eXtraWidgets/blob/master/doc/dynamic-gen-header.png)
 
 You first set the number of turtles you want via the slider. The **Generate rows** button can then call the `generate-rows` procedure, which generates one row of widgets for each turtle that we want to define. Here it is:
 
@@ -77,6 +77,8 @@ end
 ```
 Here is the resulting table for 5 rows:
 
+![](https://github.com/nicolaspayette/eXtraWidgets/blob/master/doc/dynamic-gen-rows.png)
+
 Finally, the **Setup** button calls the `setup` procedure, which uses the values entered in our "table" to actually create the turtles:
 ```
 to setup
@@ -93,4 +95,7 @@ to setup
   xw:select-tab 1 ; go back to regular interface
 end
 ```
+
 Note the `xw:select-tab 1` command, which takes us back to the regular interface tab, where the view is, so we can see the result of what we just did, which can be something like:
+
+![](https://github.com/nicolaspayette/eXtraWidgets/blob/master/doc/dynamic-gen-result.png)
