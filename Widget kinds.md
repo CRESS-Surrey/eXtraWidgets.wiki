@@ -11,7 +11,7 @@ A tab is not a widget _per se_ (and not included in the list reported by [`xw:wi
 
 [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Default
 --- | --- | --- | --- | ---
-`xw:color` | `xw:set-color` | Color | `white`
+`xw:color` | `xw:set-color` | [Color](Colors) | `white`
 `xw:enabled?` | `xw:set-enabled?` | Boolean | `true`
 `xw:key` | None | String | n/a
 `xw:kind` | None | String | `"TAB"`
