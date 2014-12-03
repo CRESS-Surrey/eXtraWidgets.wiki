@@ -41,6 +41,14 @@ Creates a widget of the specified kind. It can be one [the widget kinds bundled 
 
 If <tt><i>commands</i></tt> are provided, they will be run in [the context](Widget-contexts) of the newly created widget.
 
+By default, all new widgets are placed on _the last created tab_. If you want the widget to appear on a different tab, you need to explicitly set its `tab` property:
+
+    xw:create-tab "t1"
+    xw:create-tab "t2"         ; "t2" is the last created tab
+    xw:create-slider "s1" [
+      xw:set-tab "t1"          ; without this line, "s1" would go on "t2"
+    ]
+
 ---
 ## xw:export
 
