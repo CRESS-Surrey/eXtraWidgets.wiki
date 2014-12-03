@@ -18,13 +18,10 @@ A tab is not a widget _per se_ (and not included in the list reported by [`xw:wi
 `xw:order` | `xw:set-order` | Numeric | `0`
 
 ---
-## Note
+## Button
 
 ---
 ## Checkbox
-
----
-## Slider
 
 ---
 ## Chooser
@@ -33,9 +30,15 @@ A tab is not a widget _per se_ (and not included in the list reported by [`xw:wi
 ## Multichooser
 
 ---
-## Text Input
+## Note
 
 ---
-## Button
+## Numeric Input
+
+---
+## Slider
+
+---
+## Text Input
 
 ---
