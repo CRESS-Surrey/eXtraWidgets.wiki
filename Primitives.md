@@ -167,7 +167,10 @@ Reports the filtered list of <tt><i>widget-keys</i></tt> for which <tt><i>report
 Example:
 ```
 xw:create-tab "t1"
-foreach n-values 10 [ ? ] xw:create-slider    ; create 10 sliders
-xw:ask n-of 5 xw:sliders [ xw:set-color red ] ; make 5 of them red
-print xw:sliders xw:with [ xw:color = red ]   ; will print the keys of the 5 red sliders
+; create 10 sliders:
+foreach n-values 10 [ ? ] xw:create-slider
+; make 5 of them red:
+xw:ask n-of 5 xw:sliders [ xw:set-color red ]
+; print the keys of the 5 red sliders:
+print xw:sliders xw:with [ xw:color = red ]
 ```
