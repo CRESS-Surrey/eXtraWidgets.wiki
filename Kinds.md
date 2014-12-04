@@ -136,7 +136,6 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 [Hidden](Properties#Hidden) | `xw:hidden?` | `xw:hidden?` | Boolean | `false`
 [Key](Properties#Key) | `xw:key` | None | String | n/a
 [Kind](Properties#Kind) | `xw:kind` | None | String | `"NOTE"`
-[Label](Properties#Label) | `xw:label` | `xw:set-label` | String | `""`
 [Opaque](Properties#Opaque) | `xw:opaque?` | `xw:set-opaque?` | Boolean | `false`
 [Tab](Properties#Tab) | `xw:tab` | `xw:set-tab` | String | Last created tab
 **[Text](Properties#Text)** | `xw:text` | `xw:set-text` | String | `""`
@@ -150,15 +149,20 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 ---
 ## Numeric Input
 
+[Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
+--- | --- | ---
+`xw:create-numeric-input` | `xw:numeric-inputs` | [Number](Properties#Number)
+
 Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Default
 --- | --- | --- | --- | ---
 [Color](Properties#Color) | `xw:color` | `xw:set-color` | [Color](Colors) | `[130 188 183 255]`
 [Enabled](Properties#Enabled) | `xw:enabled?` | `xw:set-enabled?` | Boolean | `true`
-[Height](Properties#Height) | `xw:height` | `xw:set-height` | Number | `25`
+[Height](Properties#Height) | `xw:height` | `xw:set-height` | Number | `50`
 [Hidden](Properties#Hidden) | `xw:hidden?` | `xw:hidden?` | Boolean | `false`
 [Key](Properties#Key) | `xw:key` | None | String | n/a
-[Kind](Properties#Kind) | `xw:kind` | None | String | `"BUTTON"`
+[Kind](Properties#Kind) | `xw:kind` | None | String | `"NUMERIC-INPUT"`
 [Label](Properties#Label) | `xw:label` | `xw:set-label` | String | `""`
+**[Number](Properties#Number)** | `xw:number` | `xw:set-number` | Number | `0`
 [Opaque](Properties#Opaque) | `xw:opaque?` | `xw:set-opaque?` | Boolean | `true`
 [Tab](Properties#Tab) | `xw:tab` | `xw:set-tab` | String | Last created tab
 [Text color](Properties#Text-color) | `xw:text-color` | `xw:set-text-color` | [Color](Colors) | `black`
@@ -175,10 +179,10 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 --- | --- | --- | --- | ---
 [Color](Properties#Color) | `xw:color` | `xw:set-color` | [Color](Colors) | `[130 188 183 255]`
 [Enabled](Properties#Enabled) | `xw:enabled?` | `xw:set-enabled?` | Boolean | `true`
-[Height](Properties#Height) | `xw:height` | `xw:set-height` | Number | `25`
+[Height](Properties#Height) | `xw:height` | `xw:set-height` | Number | `50`
 [Hidden](Properties#Hidden) | `xw:hidden?` | `xw:hidden?` | Boolean | `false`
 [Key](Properties#Key) | `xw:key` | None | String | n/a
-[Kind](Properties#Kind) | `xw:kind` | None | String | `"BUTTON"`
+[Kind](Properties#Kind) | `xw:kind` | None | String | `"SLIDER"`
 [Label](Properties#Label) | `xw:label` | `xw:set-label` | String | `""`
 [Opaque](Properties#Opaque) | `xw:opaque?` | `xw:set-opaque?` | Boolean | `true`
 [Tab](Properties#Tab) | `xw:tab` | `xw:set-tab` | String | Last created tab
@@ -192,22 +196,26 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 ---
 ## Text Input
 
+[Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
+--- | --- | ---
+`xw:create-text-input` | `xw:text-inputs` | [Text](Properties#Text)
+
 Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Default
 --- | --- | --- | --- | ---
 [Color](Properties#Color) | `xw:color` | `xw:set-color` | [Color](Colors) | `[130 188 183 255]`
 [Enabled](Properties#Enabled) | `xw:enabled?` | `xw:set-enabled?` | Boolean | `true`
-[Height](Properties#Height) | `xw:height` | `xw:set-height` | Number | `25`
+[Height](Properties#Height) | `xw:height` | `xw:set-height` | Number | `50`
 [Hidden](Properties#Hidden) | `xw:hidden?` | `xw:hidden?` | Boolean | `false`
 [Key](Properties#Key) | `xw:key` | None | String | n/a
-[Kind](Properties#Kind) | `xw:kind` | None | String | `"BUTTON"`
+[Kind](Properties#Kind) | `xw:kind` | None | String | `"TEXT-INPUT"`
 [Label](Properties#Label) | `xw:label` | `xw:set-label` | String | `""`
 [Opaque](Properties#Opaque) | `xw:opaque?` | `xw:set-opaque?` | Boolean | `true`
 [Tab](Properties#Tab) | `xw:tab` | `xw:set-tab` | String | Last created tab
+**[Text](Properties#Text)** | `xw:text` | `xw:set-text` | String | `""`
 [Text color](Properties#Text-color) | `xw:text-color` | `xw:set-text-color` | [Color](Colors) | `black`
 [Text size](Properties#Text-size) | `xw:text-size` | `xw:set-text-size` | Number | `12`
 [Width](Properties#Width) | `xw:width` | `xw:set-width` | Number | `150`
 [X](Properties#X) | `xw:x` | `xw:set-x` | Number | `10`
 [Y](Properties#Y) | `xw:y` | `xw:set-y` | Number | `10`
-
 
 ---
