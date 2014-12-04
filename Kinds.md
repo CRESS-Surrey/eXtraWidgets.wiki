@@ -1,6 +1,6 @@
 Those are the widget kinds that are bundled with the extension:
 
-[Tab](Kinds#tab),
+- [Tab](Kinds#tab),
 [Button](Kinds#button),
 [Checkbox](Kinds#checkbox),
 [Chooser](Kinds#chooser),
@@ -8,7 +8,7 @@ Those are the widget kinds that are bundled with the extension:
 [Note](Kinds#note),
 [Numeric Input](Kinds#numeric-input),
 [Slider](Kinds#slider),
-[Text-Input](Kinds#text-input)
+[Text-Input](Kinds#text-input).
 
 (Other kinds [could also be added](Developing-Extra-Widget-Kinds).)
 
