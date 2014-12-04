@@ -1,8 +1,8 @@
 Those are the widget kinds that are bundled with the extension. Other kinds [could also be added](Developing-Extra-Widget-Kinds).
 
 ---
-[Tab](Kinds#Tab)
-[Button](Kinds#Button)
+[Tab](Kinds#tab),
+[Button](Kinds#button)
 
 ---
 ## Tab
