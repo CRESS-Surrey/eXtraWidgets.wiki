@@ -96,16 +96,23 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 ---
 ## Multichooser
 
+
+[Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
+--- | --- | ---
+`xw:create-chooser` | `xw:choosers` | [Selected Items](Properties#Selected-Items)
+
 Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Default
 --- | --- | --- | --- | ---
 [Color](Properties#Color) | `xw:color` | `xw:set-color` | [Color](Colors) | `[130 188 183 255]`
 [Enabled](Properties#Enabled) | `xw:enabled?` | `xw:set-enabled?` | Boolean | `true`
-[Height](Properties#Height) | `xw:height` | `xw:set-height` | Number | `25`
+[Height](Properties#Height) | `xw:height` | `xw:set-height` | Number | `100`
 [Hidden](Properties#Hidden) | `xw:hidden?` | `xw:hidden?` | Boolean | `false`
+[Items](Properties#Items) | `xw:items` | `xw:set-items` | List | `[]`
 [Key](Properties#Key) | `xw:key` | None | String | n/a
-[Kind](Properties#Kind) | `xw:kind` | None | String | `"BUTTON"`
+[Kind](Properties#Kind) | `xw:kind` | None | String | `"CHOOSER"`
 [Label](Properties#Label) | `xw:label` | `xw:set-label` | String | `""`
 [Opaque](Properties#Opaque) | `xw:opaque?` | `xw:set-opaque?` | Boolean | `true`
+**[Selected Items](Properties#Selected-Items)** | `xw:selected-items` | `xw:set-selected-items` | List | `[]`
 [Tab](Properties#Tab) | `xw:tab` | `xw:set-tab` | String | Last created tab
 [Text color](Properties#Text-color) | `xw:text-color` | `xw:set-text-color` | [Color](Colors) | `black`
 [Text size](Properties#Text-size) | `xw:text-size` | `xw:set-text-size` | Number | `12`
