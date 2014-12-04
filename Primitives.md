@@ -89,7 +89,7 @@ xw:clear-all
 xw:import "t1.json"
 xw:import "t2.json"
 print xw:tabs ; will print: ["t1" "t2"]
-```    
+```
 
 ---
 ## xw:<i>&lt;kinds&gt;</i>
@@ -112,6 +112,24 @@ Reports the value of the <tt><i>reporter</i></tt> for one widget (identified by 
 ## xw:<i>&lt;property&gt;</i>
 
 - <tt>xw:<i>&lt;property&gt;</i></tt>
+
+Reports the value of <i>&lt;property&gt;</i></tt> for the current [widget context](Widget-contexts).
+
+You will typically use this in the reporter block of [`xw:of`](#xwof):
+
+    print [ xw:color ] xw:of xw:widgets
+
+or [`xw:with`]:
+
+    print xw:widgets xw:with [ xw:color = red ]
+
+but sometimes also in the command blocks of [`xw:ask`](#xwask):
+
+    xw:create-slider "population" [ xw:set-label xw:key ]
+
+or [<tt>xw:create-<i>&lt;kind&gt;</i></tt>](#xwcreate-kind):
+
+    xw:ask xw:widgets [ xw:set-width xw:height * 5 ]
 
 ---
 ## xw:remove
