@@ -64,7 +64,7 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Default
 --- | --- | --- | --- | ---
 [Color](Properties#color) | `xw:color` | `xw:set-color` | [Color](Colors) | `[130 188 183 255]`
-[Enabled?](Properties#enabled?) | `xw:enabled?` | `xw:set-enabled?` | Boolean | `true`
+[Enabled?](Properties#enabled) | `xw:enabled?` | `xw:set-enabled?` | Boolean | `true`
 [Font color](Properties#font-color) | `xw:font-color` | `xw:set-font-color` | [Color](Colors) | `black`
 [Font size](Properties#font-size) | `xw:font-size` | `xw:set-font-size` | Number | `12`
 [Height](Properties#height) | `xw:height` | `xw:set-height` | Number | `25`
