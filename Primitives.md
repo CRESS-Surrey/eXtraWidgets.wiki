@@ -77,6 +77,10 @@ Note that, unlike the [<tt>xw:<i>&lt;property&gt;</i></tt>](#xwproperty) getter 
 
 - <tt>xw:<i>&lt;kinds&gt;</i></tt>
 
+Reports the list of keys of all widgets of the specified kind (where <tt><i>&lt;kinds&gt;</i></tt> is the plural form of the desired kind, e.g.: `xw:tabs`, `xw:buttons`, `xw:checkboxes`, etc.)
+
+Widgets keys are listed in alphabetical order.
+
 ---
 ## xw:of
 
