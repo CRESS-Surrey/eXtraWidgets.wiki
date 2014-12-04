@@ -94,7 +94,7 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 [Y](Properties#Y) | `xw:y` | `xw:set-y` | Number | `10`
 
 ---
-## Multichooser
+## Multi-Chooser
 
 
 [Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
