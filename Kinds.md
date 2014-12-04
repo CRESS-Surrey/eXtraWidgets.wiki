@@ -2,6 +2,7 @@ Those are the widget kinds that are bundled with the extension. Other kinds [cou
 
 ---
 [Tab](Kinds#Tab)
+[Button](Kinds#Button)
 
 ---
 ## Tab
