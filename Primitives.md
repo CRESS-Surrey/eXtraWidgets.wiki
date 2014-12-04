@@ -97,6 +97,10 @@ Widgets keys are listed in alphabetical order.
 
 - <tt>xw:remove <i>widget-key</i></tt>
 
+Removes the tab or widget identified by <tt><i>widget-key</i></tt>.
+
+If `xw:remove` is used on a tab, _all the widgets on that tab are removed as well_.
+
 If you want to remove multiple widgets at once, you can use this primitive in combination with [`foreach`](http://ccl.northwestern.edu/netlogo/docs/dictionary.html#foreach). For example, to remove all widgets, but keep the tabs:
 
     foreach xw:widgets xw:remove
