@@ -151,6 +151,10 @@ Note that, unlike the [<tt>xw:set-<i>&lt;property&gt;</i></tt>](#xwset-property)
 
 - `xw:widgets`
 
+Similar to <tt>xw:<i>&lt;kinds&gt;</i></tt>, but reports a list of _all_ widget keys (i.e., excluding tabs).
+
+Widgets keys are listed in alphabetical order.
+
 ---
 ## xw:with
 
