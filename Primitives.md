@@ -20,7 +20,7 @@
 - <tt>xw:ask <i>widget-key</i> [ <i>commands</i> ]</tt>
 - <tt>xw:ask <i>widget-keys</i> [ <i>commands</i> ]</tt>
 
-Asks one widget (identified by the string <tt><i>widget-key</i></tt>) or many widgets (identified by the list of strings <tt><i>widget-keys</i></tt>) to run some <tt><i>commands</i></tt>. The commands are run in [the context](Widget-contexts) of each given widget.
+Asks one widget (identified by <tt><i>widget-key</i></tt>) or many widgets (identified by a list of <tt><i>widget-keys</i></tt>) to run some <tt><i>commands</i></tt>. The commands are run in [the context](Widget-contexts) of each given widget.
 
 ---
 ## xw:clear-all
@@ -105,6 +105,8 @@ Widgets keys are listed in alphabetical order.
 
 - <tt>[ <i>reporter</i> ] xw:of <i>widget-key</i>
 - <tt>[ <i>reporter</i> ] xw:of <i>widget-keys</i>
+
+Reports the value of the <tt><i>reporter</i></tt> for one widget (identified by <tt><i>widget-key</i></tt>), or a list of values for many widgets (identified by a list of <tt><i>widget-keys</i></tt>). The <tt><i>reporter</i></tt> is run in [the context](Widget-contexts) of each given widget.
 
 ---
 ## xw:<i>&lt;property&gt;</i>
