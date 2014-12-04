@@ -34,10 +34,12 @@ Note that NetLogo's [`clear-all`](http://ccl.northwestern.edu/netlogo/docs/dicti
 ---
 ## xw:create-<i>&lt;kind&gt;</i>
 
-- <tt>xw:create-<i>&lt;kind&gt;</i></tt>
-- <tt>xw:create-<i>&lt;kind&gt;</i> [ <i>commands</i> ]</tt>
+- <tt>xw:create-<i>&lt;kind&gt;</i> <i>widget-key</i></tt>
+- <tt>xw:create-<i>&lt;kind&gt;</i> <i>widget-key</i> [ <i>commands</i> ]</tt>
 
 Creates a widget of the specified kind. It can be one [the widget kinds bundled with the extension](Kinds) or [a widget kind potentially developed by a third party](Developing-Extra-Widget-Kinds).
+
+The <tt><i>widget-key</i></tt> must be unique across all widget and tab keys.
 
 If <tt><i>commands</i></tt> are provided, they will be run in [the context](Widget-contexts) of the newly created widget.
 
@@ -71,6 +73,21 @@ Note that, unlike the [<tt>xw:<i>&lt;property&gt;</i></tt>](#xwproperty) getter 
 ## xw:import
 
 - <tt>xw:import <i>filename</i></tt>
+
+Loads the content of an interface saved with [`xw:export`](#xwexport). You can use `xw:import` to import multiple interfaces in the same model. You just need to make sure that all widget and tab keys are unique.
+
+Example:
+```
+xw:create-tab "t1"
+xw:export "t1.json"
+xw:clear-all
+xw:create-tab "t2"
+xw:export "t2.json"
+xw:clear-all
+xw:import "t1.json"
+xw:import "t2.json"
+print xw:tabs ; will print: ["t1" "t2"]
+```    
 
 ---
 ## xw:<i>&lt;kinds&gt;</i>
