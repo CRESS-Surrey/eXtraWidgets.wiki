@@ -151,7 +151,7 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 
 [Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
 --- | --- | ---
-`xw:create-numeric-input` | `xw:numeric-inputs` | [Number](Properties#Number)
+`xw:create-numeric-input` | `xw:numeric-inputs` | [Value](Properties#Value)
 
 Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Default
 --- | --- | --- | --- | ---
@@ -162,15 +162,14 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 [Key](Properties#Key) | `xw:key` | None | String | n/a
 [Kind](Properties#Kind) | `xw:kind` | None | String | `"NUMERIC-INPUT"`
 [Label](Properties#Label) | `xw:label` | `xw:set-label` | String | `""`
-**[Number](Properties#Number)** | `xw:number` | `xw:set-number` | Number | `0`
 [Opaque](Properties#Opaque) | `xw:opaque?` | `xw:set-opaque?` | Boolean | `true`
 [Tab](Properties#Tab) | `xw:tab` | `xw:set-tab` | String | Last created tab
 [Text color](Properties#Text-color) | `xw:text-color` | `xw:set-text-color` | [Color](Colors) | `black`
 [Text size](Properties#Text-size) | `xw:text-size` | `xw:set-text-size` | Number | `12`
+**[Value](Properties#Value)** | `xw:value` | `xw:set-value` | Number | `0`
 [Width](Properties#Width) | `xw:width` | `xw:set-width` | Number | `150`
 [X](Properties#X) | `xw:x` | `xw:set-x` | Number | `10`
 [Y](Properties#Y) | `xw:y` | `xw:set-y` | Number | `10`
-
 
 ---
 ## Slider
