@@ -119,7 +119,7 @@ You will typically use this in the reporter block of [`xw:of`](#xwof):
 
     print [ xw:color ] xw:of xw:widgets
 
-or [`xw:with`]:
+or [`xw:with`](#xwwith):
 
     print xw:widgets xw:with [ xw:color = red ]
 
