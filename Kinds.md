@@ -115,23 +115,22 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 
 Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Default
 --- | --- | --- | --- | ---
-[Color](Properties#Color) | `xw:color` | `xw:set-color` | [Color](Colors) | `[130 188 183 255]`
-[Enabled?](Properties#Enabled?) | `xw:enabled?` | `xw:set-enabled?` | Boolean | `true`
-[Font color](Properties#Font-color) | `xw:font-color` | `xw:set-font-color` | [Color](Colors) | `black`
-[Font size](Properties#Font-size) | `xw:font-size` | `xw:set-font-size` | Number | `12`
-[Height](Properties#Height) | `xw:height` | `xw:set-height` | Number | `100`
-[Hidden?](Properties#Hidden?) | `xw:hidden?` | `xw:hidden?` | Boolean | `false`
-[Items](Properties#Items) | `xw:items` | `xw:set-items` | List | `[]`
-[Key](Properties#Key) | `xw:key` | None | String | n/a
-[Kind](Properties#Kind) | `xw:kind` | None | String | `"MULTI-CHOOSER"`
-[Label](Properties#Label) | `xw:label` | `xw:set-label` | String | `""`
-[Opaque?](Properties#Opaque?) | `xw:opaque?` | `xw:set-opaque?` | Boolean | `true`
-**[Selected Items](Properties#Selected-Items)** | `xw:selected-items` | `xw:set-selected-items` | List | `[]`
-[Tab](Properties#Tab) | `xw:tab` | `xw:set-tab` | String | Last created tab
-[Width](Properties#Width) | `xw:width` | `xw:set-width` | Number | `150`
-[X](Properties#X) | `xw:x` | `xw:set-x` | Number | `10`
-[Y](Properties#Y) | `xw:y` | `xw:set-y` | Number | `10`
-
+[Color](Properties#color) | `xw:color` | `xw:set-color` | [Color](Colors) | `[130 188 183 255]`
+[Enabled?](Properties#enabled) | `xw:enabled?` | `xw:set-enabled?` | Boolean | `true`
+[Font color](Properties#font-color) | `xw:font-color` | `xw:set-font-color` | [Color](Colors) | `black`
+[Font size](Properties#font-size) | `xw:font-size` | `xw:set-font-size` | Number | `12`
+[Height](Properties#height) | `xw:height` | `xw:set-height` | Number | `100`
+[Hidden?](Properties#hidden) | `xw:hidden?` | `xw:hidden?` | Boolean | `false`
+[Items](Properties#items) | `xw:items` | `xw:set-items` | List | `[]`
+[Key](Properties#key) | `xw:key` | None | String | n/a
+[Kind](Properties#kind) | `xw:kind` | None | String | `"MULTI-CHOOSER"`
+[Label](Properties#label) | `xw:label` | `xw:set-label` | String | `""`
+[Opaque?](Properties#opaque) | `xw:opaque?` | `xw:set-opaque?` | Boolean | `true`
+**[Selected Items](Properties#selected-items)** | `xw:selected-items` | `xw:set-selected-items` | List | `[]`
+[Tab](Properties#tab) | `xw:tab` | `xw:set-tab` | String | Last created tab
+[Width](Properties#width) | `xw:width` | `xw:set-width` | Number | `150`
+[X](Properties#x) | `xw:x` | `xw:set-x` | Number | `10`
+[Y](Properties#x) | `xw:y` | `xw:set-y` | Number | `10`
 
 ---
 ## Note
