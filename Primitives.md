@@ -132,6 +132,37 @@ If you want to remove multiple widgets at once, you can use this primitive in co
 - <tt>xw:select-tab <i>tab-key</i></tt>
 - <tt>xw:select-tab <i>tab-index</i></tt>
 
+Gives the focus to the specified tab (just like if the user had clicked on the title of the tab).
+
+If you want to select one of the extra tabs that you have created, you can use the tab's `key`:
+```
+xw:create-tab "my-tab"
+xw:select-tab "my-tab"
+```
+
+If you want to select regular NetLogo tabs, you can do it by using their "tab index", which is basically the order that they appear on the screen, starting at 1. You can look at NetLogo's **Tabs** menu to see the index that you need to use: it is the same as the one you use in combination with the <kbd>Ctrl</kbd> key to active a tab. For example, before creating an extra tab: <kbd>Ctrl</kbd>+<kbd>1</kbd> for the Interface tab, <kbd>Ctrl</kbd>+<kbd>2</kbd> for the Info tab and <kbd>Ctrl</kbd>+<kbd>3</kbd> for the Code tab. Keep in mind that the extension inserts extra tabs after the Interface tab, but _before_ the info and code tabs, so these numbers can change.
+
+A common use would be to select an extra tab on startup and go back to the main interface tab on setup:
+```
+extensions [xw]
+
+to startup
+  xw:create-tab "my-tab"
+  xw:create-button "setup" [
+    xw:set-label "Setup"
+    xw:set-commands "setup"
+  ]
+  ; normally, you'd create a bunch of other widgets...
+  xw:select-tab 2 ; select "my-tab"
+end
+
+to setup
+  clear-all
+  ; here, you'd initialize your model using values from extra widgets
+  xw:select-tab 1 ; go back to main interface
+end
+```
+
 ---
 ## xw:set
 
