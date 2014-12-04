@@ -45,12 +45,26 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 ---
 ## Checkbox
 
-[Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds)
---- | ---
-`xw:create-checkbox` | `xw:checkboxes`
+[Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
+--- | --- | ---
+`xw:create-checkbox` | `xw:checkboxes` | [Selected](Properties#Selected)
 
-[Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Default
+Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Default
 --- | --- | --- | --- | ---
+[Color](Properties#Color) | `xw:color` | `xw:set-color` | [Color](Colors) | `[188 188 230 255]`
+[Enabled](Properties#Enabled) | `xw:enabled?` | `xw:set-enabled?` | Boolean | `true`
+[Height](Properties#Height) | `xw:height` | `xw:set-height` | Number | `25`
+[Hidden](Properties#Hidden) | `xw:hidden?` | `xw:hidden?` | Boolean | `false`
+[Key](Properties#Key) | `xw:key` | None | String | n/a
+[Kind](Properties#Kind) | `xw:kind` | None | String | `"BUTTON"`
+[Label](Properties#Label) | `xw:label` | `xw:set-label` | String | `""`
+[Opaque](Properties#Opaque) | `xw:opaque?` | `xw:set-opaque?` | Boolean | `true`
+[Tab](Properties#Tab) | `xw:tab` | `xw:set-tab` | String | Last created tab
+[Text color](Properties#Text-color) | `xw:text-color` | `xw:set-text-color` | [Color](Colors) | `black`
+[Text size](Properties#Text-size) | `xw:text-size` | `xw:set-text-size` | Number | `12`
+[Width](Properties#Width) | `xw:width` | `xw:set-width` | Number | `150`
+[X](Properties#X) | `xw:x` | `xw:set-x` | Number | `10`
+[Y](Properties#Y) | `xw:y` | `xw:set-y` | Number | `10`
 
 
 ---
