@@ -59,7 +59,7 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 
 [Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
 --- | --- | ---
-`xw:create-checkbox` | `xw:checkboxes` | [Selected](Properties#Selected)
+`xw:create-checkbox` | `xw:checkboxes` | [Selected](Properties#selected)
 
 Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Default
 --- | --- | --- | --- | ---
@@ -84,7 +84,7 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 
 [Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
 --- | --- | ---
-`xw:create-chooser` | `xw:choosers` | [Selected Item](Properties#Selected-Item)
+`xw:create-chooser` | `xw:choosers` | [Selected Item](Properties#selected-item)
 
 Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Default
 --- | --- | --- | --- | ---
@@ -111,7 +111,7 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 
 [Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
 --- | --- | ---
-`xw:create-multi-chooser` | `xw:multi-choosers` | [Selected Items](Properties#Selected-Items)
+`xw:create-multi-chooser` | `xw:multi-choosers` | [Selected Items](Properties#selected-items)
 
 Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Default
 --- | --- | --- | --- | ---
@@ -137,7 +137,7 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 
 [Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
 --- | --- | ---
-`xw:create-note` | `xw:notes` | [Text](Properties#Text)
+`xw:create-note` | `xw:notes` | [Text](Properties#text)
 
 Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Default
 --- | --- | --- | --- | ---
@@ -162,7 +162,7 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 
 [Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
 --- | --- | ---
-`xw:create-numeric-input` | `xw:numeric-inputs` | [Value](Properties#Value)
+`xw:create-numeric-input` | `xw:numeric-inputs` | [Value](Properties#value)
 
 Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Default
 --- | --- | --- | --- | ---
@@ -187,7 +187,7 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 
 [Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
 --- | --- | ---
-`xw:create-slider` | `xw:sliders` | [Value](Properties#Value)
+`xw:create-slider` | `xw:sliders` | [Value](Properties#value)
 
 Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Default
 --- | --- | --- | --- | ---
@@ -216,7 +216,7 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 
 [Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
 --- | --- | ---
-`xw:create-text-input` | `xw:text-inputs` | [Text](Properties#Text)
+`xw:create-text-input` | `xw:text-inputs` | [Text](Properties#text)
 
 Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Default
 --- | --- | --- | --- | ---
