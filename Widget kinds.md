@@ -99,7 +99,7 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 
 [Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
 --- | --- | ---
-`xw:create-chooser` | `xw:choosers` | [Selected Items](Properties#Selected-Items)
+`xw:create-multi-chooser` | `xw:multi-choosers` | [Selected Items](Properties#Selected-Items)
 
 Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Default
 --- | --- | --- | --- | ---
@@ -109,7 +109,7 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 [Hidden](Properties#Hidden) | `xw:hidden?` | `xw:hidden?` | Boolean | `false`
 [Items](Properties#Items) | `xw:items` | `xw:set-items` | List | `[]`
 [Key](Properties#Key) | `xw:key` | None | String | n/a
-[Kind](Properties#Kind) | `xw:kind` | None | String | `"CHOOSER"`
+[Kind](Properties#Kind) | `xw:kind` | None | String | `"MULTI-CHOOSER"`
 [Label](Properties#Label) | `xw:label` | `xw:set-label` | String | `""`
 [Opaque](Properties#Opaque) | `xw:opaque?` | `xw:set-opaque?` | Boolean | `true`
 **[Selected Items](Properties#Selected-Items)** | `xw:selected-items` | `xw:set-selected-items` | List | `[]`
