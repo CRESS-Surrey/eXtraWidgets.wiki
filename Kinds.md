@@ -1,8 +1,9 @@
-Those are the widget kinds that are bundled with the extension. Other kinds [could also be added](Developing-Extra-Widget-Kinds).
+Those are the widget kinds that are bundled with the extension:
 
----
 [Tab](Kinds#tab),
-[Button](Kinds#button)
+[Button](Kinds#button),
+[Checkbox](Kinds#checkbox),
+(Other kinds [could also be added](Developing-Extra-Widget-Kinds).)
 
 ---
 ## Tab
