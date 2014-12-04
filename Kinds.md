@@ -23,12 +23,12 @@ A tab is not a widget _per se_ (and not included in the list reported by [`xw:wi
 
 Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Default
 --- | --- | --- | --- | --- | ---
-[Color](Properties#Color) | `xw:color` | `xw:set-color` | [Color](Colors) | `white`
-[Enabled?](Properties#Enabled?) | `xw:enabled?` | `xw:set-enabled?` | Boolean | `true`
-[Key](Properties#Key) | `xw:key` | None | String | n/a
-[Kind](Properties#Kind) | `xw:kind` | None | String | `"TAB"`
-[Order](Properties#Order) | `xw:order` | `xw:set-order` | Number | `0`
-[Title](Properties#Title) | `xw:title` | `xw:set-title` | String | `""`
+[Color](Properties#color) | `xw:color` | `xw:set-color` | [Color](Colors) | `white`
+[Enabled?](Properties#enabled) | `xw:enabled?` | `xw:set-enabled?` | Boolean | `true`
+[Key](Properties#key) | `xw:key` | None | String | n/a
+[Kind](Properties#kind) | `xw:kind` | None | String | `"TAB"`
+[Order](Properties#order) | `xw:order` | `xw:set-order` | Number | `0`
+[Title](Properties#title) | `xw:title` | `xw:set-title` | String | `""`
 
 ---
 ## Button
