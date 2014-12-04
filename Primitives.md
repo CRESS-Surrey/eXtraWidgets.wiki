@@ -131,6 +131,8 @@ or [<tt>xw:create-<i>&lt;kind&gt;</i></tt>](#xwcreate-kind):
 
     xw:ask xw:widgets [ xw:set-width xw:height * 5 ]
 
+It is an error to use <tt>xw:<i>&lt;property&gt;</i></tt> in the context of a widget that does not support this particular property. Please refer to [[Kinds]] and [[Properties]] pages to learn all about the properties supported by different widget kinds.
+
 ---
 ## xw:remove
 
@@ -196,6 +198,31 @@ Note that, unlike the [<tt>xw:set-<i>&lt;property&gt;</i></tt>](#xwset-property)
 ## xw:set-<i>&lt;property&gt;</i>
 
 - <tt>xw:set-<i>&lt;property&gt; value</i></tt>
+
+Sets the value of <i>&lt;property&gt;</i></tt> for the current [widget context](Widget-contexts).
+
+You will typically use this the command blocks of [<tt>xw:create-<i>&lt;kind&gt;</i></tt>](#xwcreate-kind):
+
+    xw:create-tab "black-tab" [
+      xw:set-title "Black Tab"
+      xw:set-color black
+    ]
+    foreach n-values 10 [ ? ] [
+      xw:create-note (word ?) [
+        xw:set-text (word ?)
+        xw:set-y 10 + ? * 35
+        xw:set-opaque? true
+      ]
+    ]
+
+Or [`xw:ask`](#xwask):
+
+    xw:ask xw:notes [
+      xw:set-color one-of base-colors - 4
+      xw:set-font-color xw:color + 6
+    ]
+
+It is an error to use <tt>xw:set-<i>&lt;property&gt;</i></tt> in the context of a widget that does not support this particular property. Please refer to [[Kinds]] and [[Properties]] pages to learn all about the properties supported by different widget kinds.
 
 ---
 ## xw:widgets
