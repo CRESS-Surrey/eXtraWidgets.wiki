@@ -17,6 +17,8 @@ Those are the widget kinds that are bundled with the extension:
 
 A tab is not a widget _per se_ (and not included in the list reported by [`xw:widgets`](Primitives#xwwidgets)), but it is mostly manipulated in the same way.
 
+Extra tabs created by the extension are inserted between NetLogo's main Interface tab and the Info tab. You can change the order of the extra tabs relative to one another by setting their [order property](Properties#order).
+
 [Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
 --- | --- | ---
 `xw:create-tab` | `xw:tabs` | None
