@@ -166,15 +166,15 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Default
 --- | --- | --- | --- | ---
 [Color](Properties#color) | `xw:color` | `xw:set-color` | [Color](Colors) | `[130 188 183 255]`
-[Enabled?](Properties#enabled?) | `xw:enabled?` | `xw:set-enabled?` | Boolean | `true`
+[Enabled?](Properties#enabled) | `xw:enabled?` | `xw:set-enabled?` | Boolean | `true`
 [Font color](Properties#font-color) | `xw:font-color` | `xw:set-font-color` | [Color](Colors) | `black`
 [Font size](Properties#font-size) | `xw:font-size` | `xw:set-font-size` | Number | `12`
 [Height](Properties#height) | `xw:height` | `xw:set-height` | Number | `50`
-[Hidden?](Properties#hidden?) | `xw:hidden?` | `xw:hidden?` | Boolean | `false`
+[Hidden?](Properties#hidden) | `xw:hidden?` | `xw:hidden?` | Boolean | `false`
 [Key](Properties#key) | `xw:key` | None | String | n/a
 [Kind](Properties#kind) | `xw:kind` | None | String | `"NUMERIC-INPUT"`
 [Label](Properties#label) | `xw:label` | `xw:set-label` | String | `""`
-[Opaque?](Properties#opaque?) | `xw:opaque?` | `xw:set-opaque?` | Boolean | `true`
+[Opaque?](Properties#opaque) | `xw:opaque?` | `xw:set-opaque?` | Boolean | `true`
 [Tab](Properties#tab) | `xw:tab` | `xw:set-tab` | String | Last created tab
 **[Value](Properties#value)** | `xw:value` | `xw:set-value` | Number | `0`
 [Width](Properties#width) | `xw:width` | `xw:set-width` | Number | `150`
@@ -224,7 +224,7 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 [Font color](Properties#font-color) | `xw:font-color` | `xw:set-font-color` | [Color](Colors) | `black`
 [Font size](Properties#font-size) | `xw:font-size` | `xw:set-font-size` | Number | `12`
 [Height](Properties#height) | `xw:height` | `xw:set-height` | Number | `50`
-[Hidden?](Properties#hidden?) | `xw:hidden?` | `xw:hidden?` | Boolean | `false`
+[Hidden?](Properties#hidden) | `xw:hidden?` | `xw:hidden?` | Boolean | `false`
 [Key](Properties#key) | `xw:key` | None | String | n/a
 [Kind](Properties#kind) | `xw:kind` | None | String | `"TEXT-INPUT"`
 [Label](Properties#label) | `xw:label` | `xw:set-label` | String | `""`
