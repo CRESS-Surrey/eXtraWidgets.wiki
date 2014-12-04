@@ -39,20 +39,20 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 
 Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Default
 --- | --- | --- | --- | ---
-[Color](Properties#Color) | `xw:color` | `xw:set-color` | [Color](Colors) | `[188 188 230 255]`
-[Commands](Properties#Commands) | `xw:commands` | `xw:commands` | String | `""`
-[Enabled?](Properties#Enabled?) | `xw:enabled?` | `xw:set-enabled?` | Boolean | `true`
-[Font color](Properties#Font-color) | `xw:font-color` | `xw:set-font-color` | [Color](Colors) | `black`
-[Font size](Properties#Font-size) | `xw:font-size` | `xw:set-font-size` | Number | `12`
-[Height](Properties#Height) | `xw:height` | `xw:set-height` | Number | `25`
-[Hidden?](Properties#Hidden?) | `xw:hidden?` | `xw:hidden?` | Boolean | `false`
-[Key](Properties#Key) | `xw:key` | None | String | n/a
-[Kind](Properties#Kind) | `xw:kind` | None | String | `"BUTTON"`
-[Label](Properties#Label) | `xw:label` | `xw:set-label` | String | `""`
-[Tab](Properties#Tab) | `xw:tab` | `xw:set-tab` | String | Last created tab
-[Width](Properties#Width) | `xw:width` | `xw:set-width` | Number | `150`
-[X](Properties#X) | `xw:x` | `xw:set-x` | Number | `10`
-[Y](Properties#Y) | `xw:y` | `xw:set-y` | Number | `10`
+[Color](Properties#color) | `xw:color` | `xw:set-color` | [Color](Colors) | `[188 188 230 255]`
+[Commands](Properties#commands) | `xw:commands` | `xw:commands` | String | `""`
+[Enabled?](Properties#enabled) | `xw:enabled?` | `xw:set-enabled?` | Boolean | `true`
+[Font color](Properties#font-color) | `xw:font-color` | `xw:set-font-color` | [Color](Colors) | `black`
+[Font size](Properties#font-size) | `xw:font-size` | `xw:set-font-size` | Number | `12`
+[Height](Properties#height) | `xw:height` | `xw:set-height` | Number | `25`
+[Hidden?](Properties#hidden?) | `xw:hidden?` | `xw:hidden?` | Boolean | `false`
+[Key](Properties#key) | `xw:key` | None | String | n/a
+[Kind](Properties#kind) | `xw:kind` | None | String | `"BUTTON"`
+[Label](Properties#label) | `xw:label` | `xw:set-label` | String | `""`
+[Tab](Properties#tab) | `xw:tab` | `xw:set-tab` | String | Last created tab
+[Width](Properties#width) | `xw:width` | `xw:set-width` | Number | `150`
+[X](Properties#x) | `xw:x` | `xw:set-x` | Number | `10`
+[Y](Properties#y) | `xw:y` | `xw:set-y` | Number | `10`
 
 ---
 ## Checkbox
