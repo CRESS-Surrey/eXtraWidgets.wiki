@@ -1,9 +1,9 @@
 ---
 ## Color
-[Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type
---- | --- | --- 
-`xw:color` | `xw:set-color` | [Color](Colors)
-Applies to: 
+
+[Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Applies To
+--- | --- | --- | ---
+`xw:color` | `xw:set-color` | [Color](Colors) | [Tab](Kinds#tab), [Button](Kinds#button), [Checkbox](Kinds#checkbox), [Chooser](Kinds#chooser), [Multi-Chooser](Kinds#multi-chooser), [Note](Kinds#note), [Numeric Input](Kinds#numeric-input), [Slider](Kinds#slider), [Text-Input](Kinds#text-input).
 
 ---
 ## Commands
