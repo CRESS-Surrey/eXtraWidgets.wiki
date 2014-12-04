@@ -1,6 +1,6 @@
 Those are the widget kinds that are bundled with the extension:
 
-- [Tab](Kinds#tab),
+[Tab](Kinds#tab),
 [Button](Kinds#button),
 [Checkbox](Kinds#checkbox),
 [Chooser](Kinds#chooser),
