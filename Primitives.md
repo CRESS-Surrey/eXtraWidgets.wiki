@@ -37,7 +37,7 @@ Note that NetLogo's [`clear-all`](http://ccl.northwestern.edu/netlogo/docs/dicti
 - <tt>xw:create-<i>&lt;kind&gt;</i></tt>
 - <tt>xw:create-<i>&lt;kind&gt;</i> [ <i>commands</i> ]</tt>
 
-Creates a widget of the specified kind. It can be one [the widget kinds bundled with the extension](Widget-Kinds) or [a widget kind potentially developed by a third party](Developing-Extra-Widget-Kinds).
+Creates a widget of the specified kind. It can be one [the widget kinds bundled with the extension](Kinds) or [a widget kind potentially developed by a third party](Developing-Extra-Widget-Kinds).
 
 If <tt><i>commands</i></tt> are provided, they will be run in [the context](Widget-contexts) of the newly created widget.
 
@@ -63,7 +63,7 @@ Exports the all properties of all extra tabs and widgets to a [JSON](http://www.
 
 Reports the value of the default property for the widget identified by the string <tt><i>widget-key</i></tt>.
 
-The default property can be different (or even undefined) from one widget kind to another, but it is usually the one that you would consider to be the "value" of the widget, i.e. `value` for a slider, `selected-item` for a chooser, `selected?` for a checkbox, etc. Please refer to [the widget kinds bundled with the extension](Widget-Kinds) to learn about their default properties.
+The default property can be different (or even undefined) from one widget kind to another, but it is usually the one that you would consider to be the "value" of the widget, i.e. `value` for a slider, `selected-item` for a chooser, `selected?` for a checkbox, etc. Please refer to [the widget kinds bundled with the extension](Kinds) to learn about their default properties.
 
 Note that, unlike the [<tt>xw:<i>&lt;property&gt;</i></tt>](#xwproperty) getter primitives, `xw:get` does _not_ operate in a widget context (which is why you need to specify a <tt><i>widget-key</i></tt>).
 
@@ -110,7 +110,7 @@ If you want to remove multiple widgets at once, you can use this primitive in co
 
 Sets the value of the default property for the widget identified by the string <tt><i>widget-key</i></tt> to <tt><i>value</i></tt>.
 
-The default property can be different (or even undefined) from one widget kind to another, but it is usually the one that you would consider to be the "value" of the widget, i.e. `value` for a slider, `selected-item` for a chooser, `selected?` for a checkbox, etc. Please refer to [the widget kinds bundled with the extension](Widget-Kinds) to learn about their default properties.
+The default property can be different (or even undefined) from one widget kind to another, but it is usually the one that you would consider to be the "value" of the widget, i.e. `value` for a slider, `selected-item` for a chooser, `selected?` for a checkbox, etc. Please refer to [the widget kinds bundled with the extension](Kinds) to learn about their default properties.
 
 Note that, unlike the [<tt>xw:set-<i>&lt;property&gt;</i></tt>](#xwset-property) setter primitives, `xw:set` does _not_ operate in a widget context (which is why you need to specify a <tt><i>widget-key</i></tt>).
 
