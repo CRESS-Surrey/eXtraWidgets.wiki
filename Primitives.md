@@ -58,6 +58,8 @@ By default, all new widgets are placed on _the last created tab_. If you want th
 
 Exports the all properties of all extra tabs and widgets to a [JSON](http://www.json.org/) formatted text file that can later be re-imported with [`xw:import`](#xwimport).
 
+Using `xw:export` and looking at the content of the file is a good way to see all your widgets and the value of their properties, especially if you use a JSON pretty printer (like [this one](http://jsonprettyprint.com/), for example).
+
 ---
 ## xw:get
 
