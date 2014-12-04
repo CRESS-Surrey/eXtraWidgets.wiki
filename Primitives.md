@@ -161,3 +161,13 @@ Widgets keys are listed in alphabetical order.
 ## xw:with
 
 - <tt><i>widget-keys</i> xw:with [ <i>reporter</i> ]</tt>
+
+Reports the filtered list of <tt><i>widget-keys</i></tt> for which <tt><i>reporter</i></tt> is `true` when run in [the context](Widget-contexts) of each given widget.
+
+Example:
+```
+xw:create-tab "t1"
+foreach n-values 10 [ ? ] xw:create-slider    ; create 10 sliders
+xw:ask n-of 5 xw:sliders [ xw:set-color red ] ; make 5 of them red
+print xw:sliders xw:with [ xw:color = red ]   ; will print the keys of the 5 red sliders
+```
