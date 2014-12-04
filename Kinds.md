@@ -175,23 +175,31 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 ---
 ## Slider
 
+[Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
+--- | --- | ---
+`xw:create-slider` | `xw:sliders` | [Value](Properties#Value)
+
 Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Default
 --- | --- | --- | --- | ---
 [Color](Properties#Color) | `xw:color` | `xw:set-color` | [Color](Colors) | `[130 188 183 255]`
 [Enabled](Properties#Enabled) | `xw:enabled?` | `xw:set-enabled?` | Boolean | `true`
 [Height](Properties#Height) | `xw:height` | `xw:set-height` | Number | `50`
 [Hidden](Properties#Hidden) | `xw:hidden?` | `xw:hidden?` | Boolean | `false`
+[Increment](Properties#Increment) | `xw:increment` | `xw:set-increment` | Number | `1`
 [Key](Properties#Key) | `xw:key` | None | String | n/a
 [Kind](Properties#Kind) | `xw:kind` | None | String | `"SLIDER"`
 [Label](Properties#Label) | `xw:label` | `xw:set-label` | String | `""`
+[Maximum](Properties#Maximum) | `xw:maximum` | `xw:set-maximum` | Number | `0`
+[Minimum](Properties#Minimum) | `xw:minimum` | `xw:set-minimum` | Number | `0`
 [Opaque](Properties#Opaque) | `xw:opaque?` | `xw:set-opaque?` | Boolean | `true`
 [Tab](Properties#Tab) | `xw:tab` | `xw:set-tab` | String | Last created tab
 [Text color](Properties#Text-color) | `xw:text-color` | `xw:set-text-color` | [Color](Colors) | `black`
 [Text size](Properties#Text-size) | `xw:text-size` | `xw:set-text-size` | Number | `12`
+[Units](Properties#Units) | `xw:units` | `xw:set-units` | String | `""`
+**[Value](Properties#Value)** | `xw:value` | `xw:set-value` | Number | `50`
 [Width](Properties#Width) | `xw:width` | `xw:set-width` | Number | `150`
 [X](Properties#X) | `xw:x` | `xw:set-x` | Number | `10`
 [Y](Properties#Y) | `xw:y` | `xw:set-y` | Number | `10`
-
 
 ---
 ## Text Input
