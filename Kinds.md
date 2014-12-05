@@ -41,6 +41,8 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 
 ![Button](https://github.com/CRESS-Surrey/eXtraWidgets/blob/master/doc/button.png)
 
+A button runs the string contained in its [Commands](Properties#commands) property when clicked.
+
 [Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
 --- | --- | ---
 `xw:create-button` | `xw:buttons` | None
@@ -67,9 +69,13 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 
 ![Checkbox](https://github.com/CRESS-Surrey/eXtraWidgets/blob/master/doc/checkbox.png)
 
+A checkbox allows the user to choose if something should be `true` or `false`. It serves the same function as a regular NetLogo switch widget.
+
+The [Selected?](Properties#selected) property contains the current choice.
+
 [Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
 --- | --- | ---
-`xw:create-checkbox` | `xw:checkboxes` | [Selected](Properties#selected)
+`xw:create-checkbox` | `xw:checkboxes` | [Selected?](Properties#selected)
 
 Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Default
 --- | --- | --- | --- | ---
@@ -93,6 +99,12 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 ## Chooser
 
 ![Chooser](https://github.com/CRESS-Surrey/eXtraWidgets/blob/master/doc/chooser.png)
+
+A chooser allows the user to choose one value out of many.
+
+The available values are defined through the [Items](Properties#items) property. They are provided as a list and can be of any valid NetLogo type. (Caveat: some types don't work with [`xw:export`](Primitives#xwexport).)
+
+The [Selected Item](Properties#selected-item) contains the current choice.
 
 [Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
 --- | --- | ---
@@ -121,6 +133,8 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 ## Multi-Chooser
 
 ![Multi-Chooser](https://github.com/CRESS-Surrey/eXtraWidgets/blob/master/doc/multi-chooser.png)
+
+
 
 [Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
 --- | --- | ---
