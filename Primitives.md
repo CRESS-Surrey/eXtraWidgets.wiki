@@ -60,6 +60,8 @@ Exports the all properties of all extra tabs and widgets to a [JSON](http://www.
 
 Using `xw:export` and looking at the content of the file is a good way to see all your widgets and the value of their properties, especially if you use a JSON pretty printer (like [this one](http://jsonprettyprint.com/), for example).
 
+Note that some types of values (agents, tasks and extension objects, namely) can only be exported as strings. If you try to [import](#xwimport) them back, you won't get the original object back. As of now, items in a chooser of multi-chooser are the only things that can potentially cause this problem.
+
 ---
 ## xw:get
 
