@@ -3,7 +3,9 @@
 ---
 ## Color
 
-The background color of the widget. For widgets with the [Opaque?](#opaque) property, `xw:opaque?` need to be `true` for the background color to be apparent.
+The background color of the widget.
+
+For widgets with the [Opaque?](#opaque) property, `xw:opaque?` need to be `true` for the background color to be apparent.
 
 [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Applies To
 --- | --- | --- | ---
@@ -11,6 +13,11 @@ The background color of the widget. For widgets with the [Opaque?](#opaque) prop
 
 ---
 ## Commands
+
+The commands to be run when a [button](Kinds#button) is clicked.
+
+Those commands are provided as a string that is not pre-compiled: if there are errors in the command, you will only find out at runtime. (This is similar to using [`run`](http://ccl.northwestern.edu/netlogo/docs/dictionary.html#run) with a string).
+
 [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Applies To
 --- | --- | --- | ---
 `xw:commands` | `xw:set-commands` | String | [Button](Kinds#button).
