@@ -104,7 +104,7 @@ A chooser allows the user to choose one value out of a list.
 
 The available values are defined through the [Items](Properties#items) property. They are provided as a list and can be of any valid NetLogo type. (Caveat: some types don't work with [`xw:export`](Primitives#xwexport).)
 
-The [Selected Item](Properties#selected-item) contains the current choice.
+The [Selected Item](Properties#selected-item) property contains the current choice.
 
 [Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
 --- | --- | ---
@@ -140,7 +140,7 @@ A multi-chooser allows the user to choose _many_ values out of a list.
 
 The available values are defined through the [Items](Properties#items) property. They are provided as a list and can be of any valid NetLogo type. (Caveat: some types don't work with [`xw:export`](Primitives#xwexport).)
 
-The [Selected Items](Properties#selected-item) contains a list of the current choices.
+The [Selected Items](Properties#selected-item) property contains a list of the current choices.
 
 [Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
 --- | --- | ---
@@ -170,6 +170,10 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 
 ![Note](https://github.com/CRESS-Surrey/eXtraWidgets/blob/master/doc/note.png)
 
+A note is just text displayed on the screen; the user cannot interact with it.
+
+It is the only extra widget that is _not_ [opaque](Properties#opaque) by default, but you can make it opaque and change its background color if you want to.
+
 [Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
 --- | --- | ---
 `xw:create-note` | `xw:notes` | [Text](Properties#text)
@@ -195,6 +199,12 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 ## Numeric Input
 
 ![Numeric Input](https://github.com/CRESS-Surrey/eXtraWidgets/blob/master/doc/numeric-input.png)
+
+A numeric input box allows the user to enter a number only.
+
+If a user tries to enter anything but a valid number, they will get an error.
+
+This number is contained in the [Value](Properties#value) property.
 
 [Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
 --- | --- | ---
@@ -253,6 +263,10 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 ## Text Input
 
 ![Text input](https://github.com/CRESS-Surrey/eXtraWidgets/blob/master/doc/text-input.png)
+
+A text input box allows the user to enter any text that they want.
+
+This text is contained in the [Text](Properties#text) property.
 
 [Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
 --- | --- | ---
