@@ -59,30 +59,51 @@ The font size cannot be smaller than 1.
 
 ---
 ## Height
+
+The height of a widget, in pixels.
+
+A common use of this property is `[ xw:height + xw:y ] xw:of "widget"`, which gives you the bottom coordinate of a widget, which you can use to position another widget under it.
+
 [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Applies To
 --- | --- | --- | ---
 `xw:height` | `xw:set-height` | Number | [Button](Kinds#button), [Checkbox](Kinds#checkbox), [Chooser](Kinds#chooser), [Multi-Chooser](Kinds#multi-chooser), [Note](Kinds#note), [Numeric Input](Kinds#numeric-input), [Slider](Kinds#slider), [Text-Input](Kinds#text-input).
 
 ---
 ## Hidden?
+
+Whether a widget is hidden or not.
+
+A hidden widget is not visible to the user, but its properties can still be manipulated through code.
+
 [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Applies To
 --- | --- | --- | ---
 `xw:hidden?` | `xw:set-hidden?` | Boolean | [Button](Kinds#button), [Checkbox](Kinds#checkbox), [Chooser](Kinds#chooser), [Multi-Chooser](Kinds#multi-chooser), [Note](Kinds#note), [Numeric Input](Kinds#numeric-input), [Slider](Kinds#slider), [Text-Input](Kinds#text-input).
 
 ---
 ## Increment
+
+The number by which the value of a [Slider](Kinds#slider) is changed when a user moves it.
+
 [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Applies To
 --- | --- | --- | ---
 `xw:increment` | `xw:set-increment` | Number | [Slider](Kinds#slider).
 
 ---
 ## Items
+
+The list of items available to select in a [Chooser](Kinds#chooser) or [Multi-Chooser](Kinds#multi-chooser).
+
 [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Applies To
 --- | --- | --- | ---
 `xw:items` | `xw:set-items` | List | [Chooser](Kinds#chooser), [Multi-Chooser](Kinds#multi-chooser).
 
 ---
 ## Key
+
+The string by which a widget or tab is uniquely identified.
+
+You need to provide a key when you create a widget through [<tt>xw:create-<i>&lt;kind&gt;</i></tt>](#xwcreate-kind), but also when you want to manipulate one (or many) widgets with  [`xw:ask`](Primitives#xwask), [`xw:get`](Primitives#xwget), [`xw:import`](Primitives#xwimport), [`xw:of`](Primitives#xwof), [`xw:remove`](Primitives#xwremove), [`xw:set`](Primitives#xwset) and [`xw:with`](Primitives#xwwith). The [`xw:widgets`](Primitives#xwwidgets) and [<tt>xw:<i>&lt;kinds&gt;</i></tt>](Primitives#xwkinds) primitives report list of keys.
+
 [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Applies To
 --- | --- | --- | ---
 `xw:key` | None | String | [Tab](Kinds#tab), [Button](Kinds#button), [Checkbox](Kinds#checkbox), [Chooser](Kinds#chooser), [Multi-Chooser](Kinds#multi-chooser), [Note](Kinds#note), [Numeric Input](Kinds#numeric-input), [Slider](Kinds#slider), [Text-Input](Kinds#text-input).
@@ -173,6 +194,11 @@ The font size cannot be smaller than 1.
 
 ---
 ## Width
+
+The width of a widget, in pixels.
+
+A common use of this property is `[ xw:width + xw:y ] xw:of "widget"`, which gives you the right coordinate of a widget, which you can use to position another widget beside it.
+
 [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Applies To
 --- | --- | --- | ---
 `xw:width` | `xw:set-width` | Number | [Button](Kinds#button), [Checkbox](Kinds#checkbox), [Chooser](Kinds#chooser), [Multi-Chooser](Kinds#multi-chooser), [Note](Kinds#note), [Numeric Input](Kinds#numeric-input), [Slider](Kinds#slider), [Text-Input](Kinds#text-input).
