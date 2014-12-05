@@ -15,6 +15,8 @@ Those are the widget kinds that are bundled with the extension:
 ---
 ## Tab
 
+![Tab](https://github.com/CRESS-Surrey/eXtraWidgets/blob/master/doc/tab.png)
+
 A tab is not a widget _per se_ (and not included in the list reported by [`xw:widgets`](Primitives#xwwidgets)), but it is mostly manipulated in the same way.
 
 Extra tabs created by the extension are inserted between NetLogo's main Interface tab and the Info tab. You can change the order of the extra tabs relative to one another by setting their [order property](Properties#order).
@@ -34,6 +36,8 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 
 ---
 ## Button
+
+![Button](https://github.com/CRESS-Surrey/eXtraWidgets/blob/master/doc/button.png)
 
 [Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
 --- | --- | ---
@@ -58,6 +62,8 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 
 ---
 ## Checkbox
+
+![Checkbox](https://github.com/CRESS-Surrey/eXtraWidgets/blob/master/doc/checkbox.png)
 
 [Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
 --- | --- | ---
