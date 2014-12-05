@@ -24,6 +24,13 @@ Those commands are provided as a string that is not pre-compiled: if there are e
 
 ---
 ## Enabled?
+
+A widget that is enabled allows user to change the value(s) entered in the widget. A widget that is disabled... doesn't. A disabled widget still appears on the screen, but it is grayed out and cannot be changed until it is enabled again.
+
+For a [Note](Kinds#note), with which no user interaction is possible anyway, disabling it only makes it appear grayed out.
+
+Note that calling `xw:set-enabled? false` on a [Tab](Kinds#tab) will make all the widgets on that tab appear disabled _without_ affecting their [Enabled?](#enabled) property. This way, if you later re-enable the tab, you will get the same mixture of enabled/disabled widgets that you had before disabling the tab. If you _do_ want to individually disable all the widgets on a tab, you can do: `xw:ask xw:widgets xw:with [ xw:tab = "my-tab" ] [ xw:set-enabled? false ]`.
+
 [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Applies To
 --- | --- | --- | ---
 `xw:enabled?` | `xw:set-enabled?` | Boolean | [Tab](Kinds#tab), [Button](Kinds#button), [Checkbox](Kinds#checkbox), [Chooser](Kinds#chooser), [Multi-Chooser](Kinds#multi-chooser), [Note](Kinds#note), [Numeric Input](Kinds#numeric-input), [Slider](Kinds#slider), [Text-Input](Kinds#text-input).
