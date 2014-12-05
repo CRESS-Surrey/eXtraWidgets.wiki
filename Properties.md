@@ -39,12 +39,20 @@ Note that calling `xw:set-enabled? false` on a [Tab](Kinds#tab) will make all th
 
 ---
 ## Font-color
+
+The color of the font for text displayed on the widgets.
+
 [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Applies To
 --- | --- | --- | ---
 `xw:font-color` | `xw:set-font-color` | [Color](Colors) | [Button](Kinds#button), [Checkbox](Kinds#checkbox), [Chooser](Kinds#chooser), [Multi-Chooser](Kinds#multi-chooser), [Note](Kinds#note), [Numeric Input](Kinds#numeric-input), [Slider](Kinds#slider), [Text-Input](Kinds#text-input).
 
 ---
 ## Font-size
+
+The size of the font for text displayed on the widgets.
+
+The font size cannot be smaller than 1.
+
 [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Applies To
 --- | --- | --- | ---
 `xw:font-size` | `xw:set-font-size` | Number | [Button](Kinds#button), [Checkbox](Kinds#checkbox), [Chooser](Kinds#chooser), [Multi-Chooser](Kinds#multi-chooser), [Note](Kinds#note), [Numeric Input](Kinds#numeric-input), [Slider](Kinds#slider), [Text-Input](Kinds#text-input).
