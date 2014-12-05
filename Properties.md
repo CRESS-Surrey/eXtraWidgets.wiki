@@ -115,7 +115,11 @@ This property is read-only.
 
 A string description of the kind of a widget or tab.
 
-For example, `xw:widgets xw:with [ member? xw:kind ["SLIDER" "NUMERIC-INPUT"] ]` is the equivalent of `sentence xw:numeric-inputs xw:sliders`.
+A common use case is excluding some kinds of widgets from an operation. For example:
+
+    foreach xw:widgets xw:with [ not member? xw:kind ["NOTE" "BUTTON"] ] [
+      print xw:get ?
+    ]
 
 This property is read-only.
 
