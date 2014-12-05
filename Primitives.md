@@ -39,7 +39,7 @@ Note that NetLogo's [`clear-all`](http://ccl.northwestern.edu/netlogo/docs/dicti
 
 Creates a widget of the specified kind. It can be one [the widget kinds bundled with the extension](Kinds) or [a widget kind potentially developed by a third party](Developing-Extra-Widget-Kinds).
 
-The <tt><i>widget-key</i></tt> must be unique across all widget and tab keys.
+The <tt><i>widget-key</i></tt> must be unique across all widget and tab keys. (You should usually call [`xw:clear-all`](#xwclear-all) before creating your interface.)
 
 If <tt><i>commands</i></tt> are provided, they will be run in [the context](Widget-contexts) of the newly created widget.
 
