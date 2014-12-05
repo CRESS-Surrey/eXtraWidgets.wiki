@@ -100,7 +100,7 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 
 ![Chooser](https://github.com/CRESS-Surrey/eXtraWidgets/blob/master/doc/chooser.png)
 
-A chooser allows the user to choose one value out of many.
+A chooser allows the user to choose one value out of a list.
 
 The available values are defined through the [Items](Properties#items) property. They are provided as a list and can be of any valid NetLogo type. (Caveat: some types don't work with [`xw:export`](Primitives#xwexport).)
 
@@ -134,7 +134,13 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 
 ![Multi-Chooser](https://github.com/CRESS-Surrey/eXtraWidgets/blob/master/doc/multi-chooser.png)
 
+A multi-chooser allows the user to choose _many_ values out of a list.
 
+(This is normally done by holding the <kbd>Ctrl</kbd> key while clicking on the items.)
+
+The available values are defined through the [Items](Properties#items) property. They are provided as a list and can be of any valid NetLogo type. (Caveat: some types don't work with [`xw:export`](Primitives#xwexport).)
+
+The [Selected Items](Properties#selected-item) contains a list of the current choices.
 
 [Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
 --- | --- | ---
