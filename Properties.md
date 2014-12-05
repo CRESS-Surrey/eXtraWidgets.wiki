@@ -129,30 +129,49 @@ This property is read-only.
 
 ---
 ## Label
+
+A string that serves as a label for the widget.
+
 [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Applies To
 --- | --- | --- | ---
 `xw:label` | `xw:set-label` | String | [Button](Kinds#button), [Checkbox](Kinds#checkbox), [Chooser](Kinds#chooser), [Multi-Chooser](Kinds#multi-chooser), [Numeric Input](Kinds#numeric-input), [Slider](Kinds#slider), [Text-Input](Kinds#text-input).
 
 ---
 ## Maximum
+
+The maximum number that a user can select in a slider.
+
 [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Applies To
 --- | --- | --- | ---
 `xw:maximum` | `xw:set-maximum` | Number | [Slider](Kinds#slider).
 
 ---
 ## Minimum
+
+The minimum number that a user can select in a slider.
+
 [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Applies To
 --- | --- | --- | ---
 `xw:minimum` | `xw:set-minimum` | Number | [Slider](Kinds#slider).
 
 ---
 ## Opaque?
+
+Whether or not a widget has a colored background and a border.
+
+(Note that the background of an "opaque" widget can still be made transparent by setting it to a [transparent color](Colors), e.g.: `xw:set-color [0 0 0 0]`.)
+
 [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Applies To
 --- | --- | --- | ---
 `xw:opaque?` | `xw:set-opaque?` | Boolean | [Checkbox](Kinds#checkbox), [Chooser](Kinds#chooser), [Multi-Chooser](Kinds#multi-chooser), [Note](Kinds#note), [Numeric Input](Kinds#numeric-input), [Slider](Kinds#slider), [Text-Input](Kinds#text-input).
 
 ---
 ## Order
+
+The order in which an extra tab appears relative to other extra tabs.
+
+This property that can be set to any valid NetLogo number. Tabs will lower `xw:order` will appear before (i.e., to the left of) tabs with higher numbers. If two tabs have the same `xw:order` (as will usually be the case since all tabs have order `0` by default), they appear in order of creation­.
+
 [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Applies To
 --- | --- | --- | ---
 `xw:order` | `xw:set-order` | Number | [Tab](Kinds#tab).
