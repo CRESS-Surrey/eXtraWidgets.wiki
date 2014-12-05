@@ -90,6 +90,8 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 ---
 ## Chooser
 
+![Chooser](https://github.com/CRESS-Surrey/eXtraWidgets/blob/master/doc/chooser.png)
+
 [Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
 --- | --- | ---
 `xw:create-chooser` | `xw:choosers` | [Selected Item](Properties#selected-item)
@@ -116,6 +118,7 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 ---
 ## Multi-Chooser
 
+![Multi-Chooser](https://github.com/CRESS-Surrey/eXtraWidgets/blob/master/doc/multi-chooser.png)
 
 [Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
 --- | --- | ---
@@ -143,6 +146,8 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 ---
 ## Note
 
+![Note](https://github.com/CRESS-Surrey/eXtraWidgets/blob/master/doc/note.png)
+
 [Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
 --- | --- | ---
 `xw:create-note` | `xw:notes` | [Text](Properties#text)
@@ -166,6 +171,8 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 
 ---
 ## Numeric Input
+
+![Numeric Input](https://github.com/CRESS-Surrey/eXtraWidgets/blob/master/doc/numeric-input.png)
 
 [Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
 --- | --- | ---
@@ -191,6 +198,8 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 
 ---
 ## Slider
+
+![Slider](https://github.com/CRESS-Surrey/eXtraWidgets/blob/master/doc/slider.png)
 
 [Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
 --- | --- | ---
@@ -220,6 +229,8 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 
 ---
 ## Text Input
+
+![Text input](https://github.com/CRESS-Surrey/eXtraWidgets/blob/master/doc/text-input.png)
 
 [Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
 --- | --- | ---
