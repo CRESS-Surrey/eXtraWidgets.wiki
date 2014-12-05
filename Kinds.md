@@ -233,6 +233,14 @@ Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property)
 
 ![Slider](https://github.com/CRESS-Surrey/eXtraWidgets/blob/master/doc/slider.png)
 
+A slider allows the user to select a numeric value by moving the slider back and forth.
+
+This number is contained in the [Value](Properties#value) property.
+
+The range of values selectable by the user is constrained by the [Minimum](Properties#minimum), [Maximum](Properties#maximum) and [Increment](Properties#increment) properties. Note, however, that values you set through code with `xw:set-value` are not bound by these constraints.
+
+The [Units](Properties#units) property allows you to display a label besides the selected number (e.g., `"%"`, `"degrees"`, etc.)
+
 [Create](Primitives#xwcreate-kind) | [List](Primitives#xwkinds) | Default Property
 --- | --- | ---
 `xw:create-slider` | `xw:sliders` | [Value](Properties#value)
