@@ -1,3 +1,5 @@
+[Color](#color), [Commands](#commands), [Enabled?](#enabled?), [Font-color](#font-color), [Font-size](#font-size), [Height](#height), [Hidden?](#hidden?), [Increment](#increment), [Items](#items), [Key](#key), [Kind](#kind), [Label](#label), [Maximum](#maximum), [Minimum](#minimum), [Opaque?](#opaque?), [Order](#order), [Selected-item](#selected-item), [Selected-items](#selected-items), [Selected?](#selected?), [Tab](#tab), [Text](#text), [Title](#title), [Units](#units), [Value](#value), [Width](#width), [X](#x), [Y](#y)
+
 ---
 ## Color
 
