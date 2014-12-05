@@ -102,7 +102,9 @@ The list of items available to select in a [Chooser](Kinds#chooser) or [Multi-Ch
 
 The string by which a widget or tab is uniquely identified.
 
-You need to provide a key when you create a widget through [<tt>xw:create-<i>&lt;kind&gt;</i></tt>](#xwcreate-kind), but also when you want to manipulate one (or many) widgets with  [`xw:ask`](Primitives#xwask), [`xw:get`](Primitives#xwget), [`xw:import`](Primitives#xwimport), [`xw:of`](Primitives#xwof), [`xw:remove`](Primitives#xwremove), [`xw:set`](Primitives#xwset) and [`xw:with`](Primitives#xwwith). The [`xw:widgets`](Primitives#xwwidgets) and [<tt>xw:<i>&lt;kinds&gt;</i></tt>](Primitives#xwkinds) primitives report list of keys.
+You need to provide a key when you create a widget through [<tt>xw:create-<i>&lt;kind&gt;</i></tt>](#xwcreate-kind), but also when you want to manipulate one (or many) widgets with  [`xw:ask`](Primitives#xwask), [`xw:get`](Primitives#xwget), [`xw:of`](Primitives#xwof), [`xw:remove`](Primitives#xwremove), [`xw:set`](Primitives#xwset) and [`xw:with`](Primitives#xwwith). The [`xw:widgets`](Primitives#xwwidgets) and [<tt>xw:<i>&lt;kinds&gt;</i></tt>](Primitives#xwkinds) primitives report list of keys.
+
+This property is read-only.
 
 [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Applies To
 --- | --- | --- | ---
@@ -110,6 +112,13 @@ You need to provide a key when you create a widget through [<tt>xw:create-<i>&lt
 
 ---
 ## Kind
+
+A string description of the kind of a widget or tab.
+
+For example, `xw:widgets xw:with [ member? xw:kind ["SLIDER" "NUMERIC-INPUT"] ]` is the equivalent of `sentence xw:numeric-inputs xw:sliders`.
+
+This property is read-only.
+
 [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Applies To
 --- | --- | --- | ---
 `xw:kind` | None | String | [Tab](Kinds#tab), [Button](Kinds#button), [Checkbox](Kinds#checkbox), [Chooser](Kinds#chooser), [Multi-Chooser](Kinds#multi-chooser), [Note](Kinds#note), [Numeric Input](Kinds#numeric-input), [Slider](Kinds#slider), [Text-Input](Kinds#text-input).
