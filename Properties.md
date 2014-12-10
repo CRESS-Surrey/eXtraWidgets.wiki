@@ -224,24 +224,42 @@ If you want to create a widget on a tab other than the last tab added, it is nec
 
 ---
 ## Text
+
+The text of a note or text input widget.
+
+In the case of a text input widget, the text can be modified by the user.
+
 [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Applies To
 --- | --- | --- | ---
 `xw:text` | `xw:set-text` | String | [Note](Kinds#note), [Text-Input](Kinds#text-input).
 
 ---
 ## Title
+
+The title of a tab.
+
 [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Applies To
 --- | --- | --- | ---
 `xw:title` | `xw:set-title` | String | [Tab](Kinds#tab).
 
 ---
 ## Units
+
+The string that appears after the value on a slider widget.
+
+It is often used for things like `"%"`, `"$"`, `"km"`, etc., but it can be any string, as long as you want (though a long string may not fit in your slider).
+
 [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Applies To
 --- | --- | --- | ---
 `xw:units` | `xw:set-units` | Number | [Slider](Kinds#slider).
 
 ---
 ## Value
+
+The current numeric value of a slider or numeric input box.
+
+In both cases, the value can be modified by the user interacting with the widget.
+
 [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Applies To
 --- | --- | --- | ---
 `xw:value` | `xw:set-value` | Number | [Numeric Input](Kinds#numeric-input), [Slider](Kinds#slider).
