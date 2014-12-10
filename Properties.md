@@ -182,24 +182,40 @@ This property that can be set to any valid NetLogo number. Tabs will lower `xw:o
 
 ---
 ## Selected-item
+
+The item that is currently selected in a chooser. If no item is selected (i.e., if the list of available items is empty), it contains `nobody`.
+
 [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Applies To
 --- | --- | --- | ---
 `xw:selected-item` | `xw:set-selected-item` | Any | [Chooser](Kinds#chooser).
 
 ---
 ## Selected-items
+
+The list of items that are currently selected in a multi-chooser. It contains an empty list of no items are currently selected.
+
 [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Applies To
 --- | --- | --- | ---
 `xw:selected-items` | `xw:set-selected-items` | List | [Multi-Chooser](Kinds#multi-chooser).
 
 ---
 ## Selected?
+
+Whether or not a checkbox is currently selected.
+
 [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Applies To
 --- | --- | --- | ---
 `xw:selected?` | `xw:set-selected?` | Boolean | [Checkbox](Kinds#checkbox).
 
 ---
 ## Tab
+
+The key of the tab on which the widget currently is.
+
+By setting the value of this property, you can move a widget from one tab to another.
+
+If you want to create a widget on a tab other than the last tab added, it is necessary to manually set the tab using `xw:set-tab`.
+
 [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Applies To
 --- | --- | --- | ---
 `xw:tab` | `xw:set-tab` | String | [Button](Kinds#button), [Checkbox](Kinds#checkbox), [Chooser](Kinds#chooser), [Multi-Chooser](Kinds#multi-chooser), [Note](Kinds#note), [Numeric Input](Kinds#numeric-input), [Slider](Kinds#slider), [Text-Input](Kinds#text-input).
