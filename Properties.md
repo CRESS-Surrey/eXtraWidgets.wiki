@@ -68,6 +68,8 @@ The height of a widget, in pixels.
 
 A common use of this property is `[ xw:height + xw:y ] xw:of "widget"`, which gives you the bottom coordinate of a widget, which you can use to position another widget under it.
 
+Setting the width to a negative number is currently allowed by the extension, but it will make your widget disappear.
+
 [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Applies To
 --- | --- | --- | ---
 `xw:height` | `xw:set-height` | Number | [Button](Kinds#button), [Checkbox](Kinds#checkbox), [Chooser](Kinds#chooser), [Multi-Chooser](Kinds#multi-chooser), [Note](Kinds#note), [Numeric Input](Kinds#numeric-input), [Slider](Kinds#slider), [Text-Input](Kinds#text-input).
@@ -251,18 +253,34 @@ The width of a widget, in pixels.
 
 A common use of this property is `[ xw:width + xw:y ] xw:of "widget"`, which gives you the right coordinate of a widget, which you can use to position another widget beside it.
 
+Setting the width to a negative number is currently allowed by the extension, but it will make your widget disappear.
+
 [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Applies To
 --- | --- | --- | ---
 `xw:width` | `xw:set-width` | Number | [Button](Kinds#button), [Checkbox](Kinds#checkbox), [Chooser](Kinds#chooser), [Multi-Chooser](Kinds#multi-chooser), [Note](Kinds#note), [Numeric Input](Kinds#numeric-input), [Slider](Kinds#slider), [Text-Input](Kinds#text-input).
 
 ---
 ## X
+
+The _x_ (i.e., horizontal) coordinate of the widget on the screen.
+
+Coordinate (0, 0) is the top left corner of the screen.
+
+You can set the _x_ coordinate of a widget to a negative number, but it will make your widget disappear, partially or completely.
+
 [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Applies To
 --- | --- | --- | ---
 `xw:x` | `xw:set-x` | Number | [Button](Kinds#button), [Checkbox](Kinds#checkbox), [Chooser](Kinds#chooser), [Multi-Chooser](Kinds#multi-chooser), [Note](Kinds#note), [Numeric Input](Kinds#numeric-input), [Slider](Kinds#slider), [Text-Input](Kinds#text-input).
 
 ---
 ## Y
+
+The _y_ (i.e., vertical) coordinate of the widget on the screen.
+
+Coordinate (0, 0) is the top left corner of the screen.
+
+You can set the _y_ coordinate of a widget to a negative number, but it will make your widget disappear, partially or completely.
+
 [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Applies To
 --- | --- | --- | ---
 `xw:y` | `xw:set-y` | Number | [Button](Kinds#button), [Checkbox](Kinds#checkbox), [Chooser](Kinds#chooser), [Multi-Chooser](Kinds#multi-chooser), [Note](Kinds#note), [Numeric Input](Kinds#numeric-input), [Slider](Kinds#slider), [Text-Input](Kinds#text-input).
