@@ -14,6 +14,10 @@ Ideally, `api` would have contained only interfaces, but as it stands, it contai
 
 The point of having separate modules for `core` and `xw` (the latter being the extension itself) is that, in theory, the extension is only one of the possible ways to manipulate extra widgets. We could envision a plugin that would manipulate all widgets through the GUI. This plugin would depend on `core` and could co-exist with the extension while remaining independent from it.
 
+## A note about versions
+
+Since the extension is [built to work with NetLogo 5.x](https://github.com/NetLogo/NetLogo/wiki/Building#tools), you need to use Scala 2.9.x and Java 6.
+
 ## Widget Kinds
 
 As you can see from [the source code of various widget kinds bundled with the extension](https://github.com/CRESS-Surrey/eXtraWidgets/tree/master/xw/widgets), you need to define at least two classes to create a new widget kind:
@@ -44,17 +48,53 @@ Also note that `WidgetKind` has a type parameter that indicates the type of the 
 
     class MyWidgetKind[W <: MyWidget] extends WidgetKind[W]
 
-Well, that's not quite true. The api does provide [JComponentWidgetKind](https://cress-surrey.github.io/eXtraWidgets/#uk.ac.surrey.xw.api.JComponentWidgetKind), a class that extends `WidgetKind` with most of the properties you need for a [`JComponent`](https://docs.oracle.com/javase/6/docs/api/javax/swing/JComponent.html) widget. I see no reason why you wouldn't want to do that. So:
+Well, that's not quite true. The api does provide [`JComponentWidgetKind`](https://cress-surrey.github.io/eXtraWidgets/#uk.ac.surrey.xw.api.JComponentWidgetKind), a class that extends `WidgetKind` with most of the properties you need for a [`JComponent`](https://docs.oracle.com/javase/6/docs/api/javax/swing/JComponent.html) widget. I see no reason why you wouldn't want to do that. So:
 
     class MyWidgetKind[W <: MyWidget] extends JComponentWidgetKind[W]
 
 Note that, in such a case, `MyWidget` would need to extend `JComponentWidget` (which, again, is something that you probably want. The extension also provide a couple of more specialized kinds, of which [`LabeledPanelWidgetKind`](https://cress-surrey.github.io/eXtraWidgets/#uk.ac.surrey.xw.api.LabeledPanelWidgetKind) (the "super kind" of choosers, multi-choosers, sliders and inputs) is more likely to be useful.
 
+To conclude with an example, here is (as of December 2014), the full `SliderKind` class (a lot of stuff being provided by `LabeledPanelWidgetKind`, of course):
+
+```scala
+class SliderKind[W <: Slider] extends LabeledPanelWidgetKind[W] {
+  override val name = "SLIDER"
+  override val newWidget = new Slider(_, _, _)
+  val valueProperty = new DoubleProperty[W](
+    "VALUE", Some(_.sliderData.setValue(_)), _.sliderData.value, 50)
+  override val defaultProperty = Some(valueProperty)
+  override val propertySet = super.propertySet ++ Set(valueProperty,
+    new StringProperty[W]("UNITS",
+      Some(_.setUnits(_)), _.units),
+    new DoubleProperty[W]("MINIMUM",
+      Some(_.sliderData.setMinimum(_)), _.sliderData.minimum, 0d),
+    new DoubleProperty[W]("MAXIMUM",
+      Some(_.sliderData.setMaximum(_)), _.sliderData.maximum, 100d),
+    new DoubleProperty[W]("INCREMENT",
+      Some(_.sliderData.setIncrement(_)), _.sliderData.increment, 1d)
+  )
+}
+```
+
 ### The `ExtraWidget` Class
 
-    val kind = new NoteKind[this.type]
+This is the code for your actual widget.
 
-(Note: perhaps there would be a way to organize the types such that it would be necessary to provide the widget's singleton type (`this.type`) to the kind class, but I haven't found it yet.)
+```scala
+class Slider(
+  val key: WidgetKey,
+  val state: State,
+  val ws: GUIWorkspace)
+  extends LabeledPanelWidget {
+
+  override val kind = new SliderKind[this.type]
+
+  // ... lots of other stuff ...
+
+}
+```
+
+(Note: perhaps there would be a way to organize the types such that it would not be necessary to provide the widget's singleton type (`this.type`) to the kind class, but I haven't found it yet.)
 
 ## Properties
 
