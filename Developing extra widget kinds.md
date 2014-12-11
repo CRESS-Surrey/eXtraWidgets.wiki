@@ -16,6 +16,8 @@ The point of having separate modules for `core` and `xw` (the latter being the e
 
 As you can see from [the source code of various widget kinds bundled with the extension](https://github.com/CRESS-Surrey/eXtraWidgets/tree/master/xw/widgets), you need to define at least two classes to create a new widget kind:
 
-- a class that extends `uk.ac.surrey.xw.api.WidgetKind`.
+- A class that extends [`uk.ac.surrey.xw.api.WidgetKind`](https://github.com/CRESS-Surrey/eXtraWidgets/blob/master/api/src/main/scala/uk/ac/surrey/xw/api/WidgetKind.scala). This is the definition of your widget that will be loaded at runtime by the extension to find out what properties are available for your kind and what to name the primitives that it will generate.
 
-- a class that extends `uk.ac.surrey.xw.api.ExtraWidget`
+- A class that extends [`uk.ac.surrey.xw.api.ExtraWidget`](https://github.com/CRESS-Surrey/eXtraWidgets/blob/master/api/src/main/scala/uk/ac/surrey/xw/api/ExtraWidget.scala). This is the class of your widgets themselves, those that will appear on the screen.
+
+We'll say a few words about each of those in turn. This, along with (Properties)[#properties], should be enough to get you started.
