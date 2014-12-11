@@ -38,8 +38,17 @@ In addition, you will most likely want to provide:
 
 In some instances, you may want to also provide:
 
-- A plural name for kind (`pluralName`). The extension usually just adds an `'S'`, but sometimes, that's not enough (e.g., `"CHECKBOX"` → `"CHECKBOXES"`).
+- A plural name for your kind (`pluralName`). The extension usually just adds an `'S'`, but sometimes, that's not enough (e.g., `"CHECKBOX"` → `"CHECKBOXES"`).
 
+Also note that `WidgetKind` has a type parameter that indicates the type of the widget instances. When extending `WidgetKind`, you will typically do something like this:
+
+    class MyWidgetKind[W <: MyWidget] extends WidgetKind[W]
+
+Well, that's not quite true. The api does provide [JComponentWidgetKind](https://cress-surrey.github.io/eXtraWidgets/#uk.ac.surrey.xw.api.JComponentWidgetKind), a class that extends `WidgetKind` with most of the properties you need for a [`JComponent`](https://docs.oracle.com/javase/6/docs/api/javax/swing/JComponent.html) widget. I see no reason why you wouldn't want to do that. So:
+
+    class MyWidgetKind[W <: MyWidget] extends JComponentWidgetKind[W]
+
+Note that, in such a case, `MyWidget` would need to extend `JComponentWidget` (which, again, is something that you probably want. The extension also provide a couple of more specialized kinds, of which [`LabeledPanelWidgetKind`](https://cress-surrey.github.io/eXtraWidgets/#uk.ac.surrey.xw.api.LabeledPanelWidgetKind) (the "super kind" of choosers, multi-choosers, sliders and inputs) is more likely to be useful.
 
 ### The `ExtraWidget` Class
 
