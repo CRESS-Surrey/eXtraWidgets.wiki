@@ -26,9 +26,26 @@ We'll say a few words about each of those in turn. This, along with (Properties)
 
 ### The `WidgetKind` Class
 
-You should refer to [the ScalaDoc](https://cress-surrey.github.io/eXtraWidgets/#uk.ac.surrey.xw.api.WidgetKind) for details, but when extending
+You should refer to [the ScalaDoc](https://cress-surrey.github.io/eXtraWidgets/#uk.ac.surrey.xw.api.WidgetKind) for details, but when extending `WidgetKind`, there are two things that you absolutely need to provide:
+
+- A name for your class (`name`) that the extension will use to generate primitives.
+- A constructor function (`newWidget`) that the extension will use to create widget instances.
+
+In addition, you will most likely want to provide:
+
+- A few extra [properties](#properties) (`WidgetKind` gives you the `KIND` and `KEY` properties, but your widget would be useful if that is all you had). Be sure to override `propertySet` to include your custom properties, probably by appending your own set to `super.propertySet`.
+- A default property (`defaultProperty`) to be used with the `xw:get` and `xw:set` primitives.
+
+In some instances, you may want to also provide:
+
+- A plural name for kind (`pluralName`). The extension usually just adds an `'S'`, but sometimes, that's not enough (e.g., `"CHECKBOX"` → `"CHECKBOXES"`).
+
 
 ### The `ExtraWidget` Class
+
+    val kind = new NoteKind[this.type]
+
+(Note: perhaps there would be a way to organize the types such that it would be necessary to provide the widget's singleton type (`this.type`) to the kind class, but I haven't found it yet.)
 
 ## Properties
 
