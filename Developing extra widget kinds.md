@@ -8,7 +8,9 @@ Here is the dependency diagram:
 
 It is basically a summary of the information contained in the main [`build.sbt`](https://github.com/CRESS-Surrey/eXtraWidgets/blob/master/build.sbt). Each module is a separate sbt sub-project and compiles to its own JAR.
 
-All new widget kinds should only depend on the `api` JAR. Ideally, `api` would have contained only interfaces, but as it stands, it contains implementations as well. Future work on the project should try to move most implementations to `core`.
+All new widget kinds should only depend on the `api` JAR.
+
+Ideally, `api` would have contained only interfaces, but as it stands, it contains implementations as well. Future work on the project should try to move most implementations to `core`.
 
 The point of having separate modules for `core` and `xw` (the latter being the extension itself) is that, in theory, the extension is only one of the possible ways to manipulate extra widgets. We could envision a plugin that would manipulate all widgets through the GUI. This plugin would depend on `core` and could co-exist with the extension while remaining independent from it.
 
@@ -21,3 +23,15 @@ As you can see from [the source code of various widget kinds bundled with the ex
 - A class that extends [`uk.ac.surrey.xw.api.ExtraWidget`](https://github.com/CRESS-Surrey/eXtraWidgets/blob/master/api/src/main/scala/uk/ac/surrey/xw/api/ExtraWidget.scala). This is the class of your widgets themselves, those that will appear on the screen.
 
 We'll say a few words about each of those in turn. This, along with (Properties)[#properties], should be enough to get you started.
+
+### The `WidgetKind` Class
+
+You should refer to [the ScalaDoc](https://cress-surrey.github.io/eXtraWidgets/#uk.ac.surrey.xw.api.WidgetKind) for details, but when extending
+
+### The `ExtraWidget` Class
+
+## Properties
+
+## A note about Java
+
+I think it should be possible to create new widget kinds using Java (or any other JVM language, for that matter), but I haven't tried. That being said, interacting with NetLogo in general is much easier from Scala then from Java. And there is a better chance that I will be able to help you with your project if you use Scala.
