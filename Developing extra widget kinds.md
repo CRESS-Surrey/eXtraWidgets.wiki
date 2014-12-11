@@ -43,6 +43,7 @@ In addition, you will most likely want to provide:
 In some instances, you may want to also provide:
 
 - A plural name for your kind (`pluralName`). The extension usually just adds an `'S'`, but sometimes, that's not enough (e.g., `"CHECKBOX"` → `"CHECKBOXES"`).
+- Default values for your properties (`defaultValues`).
 
 Also note that `WidgetKind` has a type parameter that indicates the type of the widget instances. When extending `WidgetKind`, you will typically do something like this:
 
@@ -80,6 +81,10 @@ class SliderKind[W <: Slider] extends LabeledPanelWidgetKind[W] {
 
 This is the code for your actual widget.
 
+One requirement is that your constructor should take parameters of types  list should be of type [`WidgetKey`](https://cress-surrey.github.io/eXtraWidgets/#uk.ac.surrey.xw.api.package), [`State`](https://cress-surrey.github.io/eXtraWidgets/#uk.ac.surrey.xw.api.State), and [`GUIWorkspace`](https://github.com/NetLogo/NetLogo/blob/5.x/src/main/org/nlogo/window/GUIWorkspace.java).
+
+The other requirement is that you provide a `kind` value for instances of your class. The code for `Slider` illustrates both of these requirements:
+
 ```scala
 class Slider(
   val key: WidgetKey,
@@ -95,6 +100,10 @@ class Slider(
 ```
 
 (Note: perhaps there would be a way to organize the types such that it would not be necessary to provide the widget's singleton type (`this.type`) to the kind class, but I haven't found it yet.)
+
+Notice how the class extends `LabeledPanelWidget` (which in turn extends `JComponentWidget` and so on until we reach `ExtraWidget` as the root class).
+
+
 
 ## Properties
 
