@@ -81,9 +81,9 @@ class SliderKind[W <: Slider] extends LabeledPanelWidgetKind[W] {
 
 This is the code for your actual widget.
 
-One requirement is that your constructor should take parameters of types  list should be of type [`WidgetKey`](https://cress-surrey.github.io/eXtraWidgets/#uk.ac.surrey.xw.api.package), [`State`](https://cress-surrey.github.io/eXtraWidgets/#uk.ac.surrey.xw.api.State), and [`GUIWorkspace`](https://github.com/NetLogo/NetLogo/blob/5.x/src/main/org/nlogo/window/GUIWorkspace.java).
+One requirement is that your constructor should take parameters [key: `WidgetKey`](https://cress-surrey.github.io/eXtraWidgets/#uk.ac.surrey.xw.api.package), [state: `State`](https://cress-surrey.github.io/eXtraWidgets/#uk.ac.surrey.xw.api.State), and [ws: `GUIWorkspace`](https://github.com/NetLogo/NetLogo/blob/5.x/src/main/org/nlogo/window/GUIWorkspace.java), and that those are declared as **`val`** so that they implement abstract values of the same name in `ExtraWidget`.
 
-The other requirement is that you provide a `kind` value for instances of your class. The code for `Slider` illustrates both of these requirements:
+The other requirement is that you provide a `kind` value for instances of your class. The code for `Slider` illustrates these requirements:
 
 ```scala
 class Slider(
