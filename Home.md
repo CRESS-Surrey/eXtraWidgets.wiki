@@ -28,7 +28,8 @@ to startup
   xw:create-slider "population" [
     xw:set-label "Population size"
   ]
-  ; a "multi-chooser", unlike a regular chooser, lets you select multiple items:
+  ; a "multi-chooser", unlike a regular chooser,
+  ; lets you select multiple items:
   xw:create-multi-chooser "shapes" [
     xw:set-label "Other shapes to use"
     xw:set-items ["airplane" "arrow" "bug" "butterfly" "turtle"]
@@ -40,14 +41,16 @@ to startup
   ; you can also put buttons on the extra tabs:
   xw:create-button "setup" [
     xw:set-label "Push me!"
-    xw:set-commands "setup" ; commands, given as strings, are compiled on execution
+    ; commands, given as strings, are compiled on execution:
+    xw:set-commands "setup"
     xw:set-y [ xw:y + xw:height + 10 ] xw:of "shapes"
   ]
   ; xw:ask let's you do stuff with multiple widgets at a time
   ; (see also xw:of and xw:with)
   xw:ask xw:widgets [
     xw:set-color one-of base-colors + 3 ; widgets can be any color!
-    xw:set-font-color xw:color - 6 ; and you can change their text color as well
+    ; and you can change their text color as well:
+    xw:set-font-color xw:color - 6
   ]
   xw:select-tab 2 ; show our newly created tab
 end
@@ -55,7 +58,7 @@ end
 
 Here is a possible outcome of this procedure on Linux (it would look slightly different on Mac or Windows):
 
-![a screenshot of the result](doc/demo.png)
+![a screenshot of the result](https://github.com/CRESS-Surrey/eXtraWidgets/raw/master/doc/demo.png)
 
 Now let's use the values from those widgets in your `setup` procedure. As opposed to regular NetLogo widgets, extra widgets don't create global variables. You need to use `xw:get` and `xw:set` to get and set their values. Here is how you could do it in this case:
 
