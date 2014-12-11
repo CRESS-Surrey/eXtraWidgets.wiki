@@ -1,6 +1,12 @@
 # Getting Started
 
-........, especially the [Primitives](https://github.com/CRESS-Surrey/eXtraWidgets/wiki/Primitives) and [Bundled Widget Kinds](https://github.com/CRESS-Surrey/eXtraWidgets/wiki/Kinds) pages.
+After [installing the extension](https://github.com/CRESS-Surrey/eXtraWidgets#installing) the best way to learn how to use it is probably to follow a sequence like this:
+
+- First try [the simple example below](#getting-your-feet-wet);
+- Then, the one important concept to understand is [how widget contexts work](Widget-contexts);
+- After that, learning [how to create a dynamic interface](Creating-dynamic-interfaces) will help you take things a step further;
+- Once you've done all that, it's mostly a matter of getting to know all the [primitives](Primitives), [widget kinds](Kinds) and [properties](#Properties).
+- Finally, if you are planning to perform experiments on your model, you should read the section on [how to use the extension with BehaviorSpace](Using-the-extension-with-BehaviorSpace).
 
 # Getting Help
 
