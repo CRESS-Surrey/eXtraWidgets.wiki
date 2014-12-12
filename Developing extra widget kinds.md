@@ -1,3 +1,5 @@
+This is the documentation for developers wanting to extend the extension. Users wanting to learn about the extension should [start here instead](https://github.com/CRESS-Surrey/eXtraWidgets/wiki).
+
 ## Architecture
 
 The eXtraWidget architecture is fairly modular. Complete understanding of it is not strictly required for developing new kinds of widgets, but it can't hurt to have an overview.
@@ -13,6 +15,10 @@ All new widget kinds should only depend on the `api` JAR.
 Ideally, `api` would have contained only interfaces, but as it stands, it contains implementations as well. Future work on the project should try to move most implementations to `core`.
 
 The point of having separate modules for `core` and `xw` (the latter being the extension itself) is that, in theory, the extension is only one of the possible ways to manipulate extra widgets. We could envision a plugin that would manipulate all widgets through the GUI. This plugin would depend on `core` and could co-exist with the extension while remaining independent from it.
+
+The state of the extension (i.e., widgets and the values of their properties) is stored in a map of maps: `Map[WidgetKey, Map[PropertyKey, PropertyValue]]`. In other words, a map from widget keys to maps from property keys to property values. These maps are Java [`ConcurrentSkipListMap`](https://docs.oracle.com/javase/6/docs/api/java/util/concurrent/ConcurrentSkipListMap.html), which allows for concurrent access and keeps the keys in alphabetical order.
+
+The concurrent access part is important because the map can be modified from both NetLogo's job thread (when extension [[primitives]] are used) and the AWT Event thread (when a user manipulates widgets on the screen). You should probably read [the note on threads in the NetLogo architecture guide](https://github.com/NetLogo/NetLogo/wiki/Architecture#threads) to get a better idea of what this implies.
 
 ## A note about versions
 
@@ -102,6 +108,11 @@ class Slider(
 (Note: perhaps there would be a way to organize the types such that it would not be necessary to provide the widget's singleton type (`this.type`) to the kind class, but I haven't found it yet.)
 
 Notice how the class extends `LabeledPanelWidget` (which in turn extends `JComponentWidget` and so on until we reach `ExtraWidget` as the root class).
+
+The actual content of the class will vary a lot from one widget to another. 
+
+- A bunch of getters and setters to be used by [properties](#properties).
+- A [swing event listener](http://docs.oracle.com/javase/tutorial/uiswing/events/) that will update the state of the extension using the `ExtraWidget.updateInState` method.
 
 
 
