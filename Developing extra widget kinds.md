@@ -124,12 +124,34 @@ slider.onStateChange { _ ⇒
 
 The `onStateChange` method (defined in the [`uk.ac.surrey.xw.api.swing`](https://github.com/CRESS-Surrey/eXtraWidgets/blob/master/api/src/main/scala/uk/ac/surrey/xw/api/swing/package.scala) package) is just a shortcut to add a [`javax.swing.event.ChangeListener`](https://docs.oracle.com/javase/6/docs/api/javax/swing/event/ChangeListener.html) to our slider. `sliderData.updateFromTicks(slider.getValue)` and `valueLabel.update()` update some fields of the widget class following the change of value.
 
-The interesting line is `updateInState(kind.valueProperty)`: it tells the extension to update the `valueProperty` of the slider (as defined in `SliderKind`) in its state map. And properties happened to be the topic of our next section.
+The interesting line is `updateInState(kind.valueProperty)`: it tells the extension to update the `valueProperty` of the slider (as defined in `SliderKind`) in its state map. And properties happen to be the topic of our next section.
 
 ## Properties
 
+Unless you need `Float`s or `Long`s (for which I haven't defined property classes) you shouldn't have to write property classes: you just need to understand how to create instances of the provided classes. Those are:
 
+- `ObjectProperty`
+- `StringProperty`
+- `BooleanProperty`
+- `IntegerProperty`
+- `DoubleProperty`
+- `ColorProperty`
+- `ListProperty`
+
+As might you might have guessed, each of them allows you to define a property of a particular type. When creating an instance, you will need to provide:
+
+- The type of the widget that this property applies to. This is normally the type parameter of the widget kind itself. For example, if your kind is defined as `SliderKind[W <: Slider]`, you just pass on `W` to your property definitions, e.g.: `new StringProperty[W](/*...*/)`.
+- The property key, as an uppercase string.
+- A setter function of type `Option[(W, T) ⇒ Unit]`, where `W` is the widget's type and `T` is the property's type. Often, this will just forward a call the a method of the widget. For example, the setter of the `"UNITS"` property in a slider is: `Some(_.setUnits(_))`. If the property should be read-only, simply pass `None` instead.
+- A getter function of type `W ⇒ T`. Again, this is most likely just a call to a getter method in the widget, e.g.: `_.units`.
+- A default value for the property. That last parameter can be omitted, in which case the default will be: `nobody` for an `ObjectProperty`, `""` for a `StringProperty`, `false` for a `BooleanProperty`, `0` for an `IntegerProperty`, `0.0` for a `DoubleProperty`, `white` for a `ColorProperty` and `[]` for a `ListProperty`.
+
+And that's it. Don't forget to make sure that your properties are included in the `propertySet` of your `WidgetKind`.
 
 ## A note about Java
 
 I think it should be possible to create new widget kinds using Java (or any other JVM language, for that matter), but I haven't tried. That being said, interacting with NetLogo in general is much easier from Scala then from Java. And there is a better chance that I will be able to help you with your project if you use Scala.
+
+## Getting help
+
+In addition to the usual options of [opening a new issue](https://github.com/CRESS-Surrey/eXtraWidgets/issues/new) or [asking a question on StackOverflow](http://stackoverflow.com/questions/tagged/netlogo), you're welcome to [send me an email](mailto:nicolaspayette@gmail.com) if you're thinking about developing a new widget kind. I am well aware that the instructions provided here are a little thin, and I'd be happy to fill in the gaps as needed.
