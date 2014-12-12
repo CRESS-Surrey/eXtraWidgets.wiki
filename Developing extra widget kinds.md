@@ -112,7 +112,19 @@ The actual content of the class will vary a lot from one widget to another.
 - A bunch of getters and setters to be used by [properties](#properties).
 - A [swing event listener](http://docs.oracle.com/javase/tutorial/uiswing/events/) that will update the state of the extension using the `ExtraWidget.updateInState` method.
 
+The goal of `updateInState` is to update the value of a property in the extension's `State` following user interactions. In a slider, for example, this is what happens when a user *********
 
+```scala
+slider.onStateChange { _ ⇒
+  sliderData.updateFromTicks(slider.getValue)
+  valueLabel.update()
+  updateInState(kind.valueProperty)
+}
+```
+
+The `onStateChange` method (defined in the [`uk.ac.surrey.xw.api.swing`](https://github.com/CRESS-Surrey/eXtraWidgets/blob/master/api/src/main/scala/uk/ac/surrey/xw/api/swing/package.scala) package) is just a shortcut to add a [`javax.swing.event.ChangeListener`](https://docs.oracle.com/javase/6/docs/api/javax/swing/event/ChangeListener.html) to our slider. `sliderData.updateFromTicks(slider.getValue)` and `valueLabel.update()` update some fields of the widget class following **************
+
+The interesting line is `updateInState(kind.valueProperty)` 
 
 ## Properties
 
