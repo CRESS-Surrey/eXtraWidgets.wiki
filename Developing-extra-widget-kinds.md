@@ -41,7 +41,7 @@ You should refer to [the ScalaDoc](https://cress-surrey.github.io/eXtraWidgets/#
 
 In addition, you will most likely want to provide:
 
-- A few extra [properties](#properties) (`WidgetKind` gives you the `KIND` and `KEY` properties, but your widget would be useful if that is all you had). Be sure to override `propertySet` to include your custom properties, probably by appending your own set to `super.propertySet`.
+- A few extra [properties](#properties) (`WidgetKind` gives you the `KIND` and `KEY` properties, but your widget would not be very useful if that is all you had). Be sure to override `propertySet` to include your custom properties, probably by appending your own set to `super.propertySet`.
 - A default property (`defaultProperty`) to be used with the `xw:get` and `xw:set` primitives.
 
 In some instances, you may want to also provide:
