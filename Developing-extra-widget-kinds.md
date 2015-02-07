@@ -30,7 +30,7 @@ As you can see from [the source code of various widget kinds bundled with the ex
 
 - A class that extends [`uk.ac.surrey.xw.api.ExtraWidget`](https://github.com/CRESS-Surrey/eXtraWidgets/blob/master/api/src/main/scala/uk/ac/surrey/xw/api/ExtraWidget.scala). This is the class of your widgets themselves, those that will appear on the screen.
 
-We'll say a few words about each of those in turn. This, along with (Properties)[#properties], should be enough to get you started.
+We'll say a few words about each of those in turn. This, along with [Properties](#properties), should be enough to get you started.
 
 ### The `WidgetKind` Class
 
