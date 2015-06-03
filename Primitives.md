@@ -6,6 +6,7 @@
 [`xw:import`](#xwimport),
 [<tt>xw:<i>&lt;kinds&gt;</i></tt>](#xwkinds),
 [`xw:of`](#xwof),
+[<tt>xw:on-<i>&lt;property&gt;</i>-change</tt>](#xwon-property-change),
 [<tt>xw:<i>&lt;property&gt;</i></tt>](#xwproperty),
 [`xw:remove`](#xwremove),
 [`xw:select-tab`](#xwselect-tab),
