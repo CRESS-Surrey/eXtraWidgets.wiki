@@ -111,6 +111,21 @@ Widgets keys are listed in alphabetical order.
 Reports the value of the <tt><i>reporter</i></tt> for one widget (identified by <tt><i>widget-key</i></tt>), or a list of values for many widgets (identified by a list of <tt><i>widget-keys</i></tt>). The <tt><i>reporter</i></tt> is run in [the context](Widget-contexts) of each given widget.
 
 ---
+## xw:on-<i>&lt;property&gt;</i>-change 
+
+- xw:on-<i>&lt;property&gt;</i>-change _command-task_
+
+Registers an event listener on <i>&lt;property&gt;</i>: each time the value of property changes, _command-task_ gets executed, with the new value as an input to the task (see [`?`](http://ccl.northwestern.edu/netlogo/docs/dictionary.html#ques)). The task is executed in the context of the widget whose property just changed.
+
+Example:
+```
+xw:create-chooser "c1" [
+  xw:set-items base-colors
+  xw:on-selected-item-change [ xw:set-color ? ]
+]
+```
+
+---
 ## xw:<i>&lt;property&gt;</i>
 
 - <tt>xw:<i>&lt;property&gt;</i></tt>
