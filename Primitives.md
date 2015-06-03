@@ -114,7 +114,7 @@ Reports the value of the <tt><i>reporter</i></tt> for one widget (identified by 
 ---
 ## xw:on-<i>&lt;property&gt;</i>-change 
 
-- xw:on-<i>&lt;property&gt;</i>-change _command-task_
+- <tt>xw:on-<i>&lt;property&gt;</i>-change <i>command-task</i></tt>
 
 Registers an event listener on <i>&lt;property&gt;</i>: each time the value of property changes, _command-task_ gets executed, with the new value as an input to the task (see [`?`](http://ccl.northwestern.edu/netlogo/docs/dictionary.html#ques)). The task is executed in the context of the widget whose property just changed.
 
