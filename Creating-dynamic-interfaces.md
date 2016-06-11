@@ -2,7 +2,7 @@ One advantage of the eXtraWidgets extension over the regular NetLogo interface i
 
 Generating a varying number of rows of widgets, that act together as a sort of table for entering data, is an example of that. In order to do that, you can start by creating widgets for entering the parameters that will be used to generate the rest of the interface:
 
-```
+```nlogo
 extensions [xw]
 
 to startup
@@ -40,7 +40,7 @@ Here is the result on Linux:
 
 You first set the number of turtles you want via the slider. The **Generate rows** button can then call the `generate-rows` procedure, which generates one row of widgets for each turtle that we want to define. Here it is:
 
-```
+```nlogo
 to generate-rows
   foreach xw:widgets xw:with [
     not member? xw:key ["nb-rows" "generate" "setup"]
@@ -82,7 +82,7 @@ Here is the resulting table for 5 rows:
 ![](https://github.com/CRESS-Surrey/eXtraWidgets/blob/master/doc/dynamic-gen-rows.png)
 
 Finally, the **Setup** button calls the `setup` procedure, which uses the values entered in our "table" to actually create the turtles:
-```
+```nlogo
 to setup
   clear-all
   let n length xw:text-inputs
