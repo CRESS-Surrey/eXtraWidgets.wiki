@@ -45,15 +45,15 @@ to generate-rows
   foreach xw:widgets xw:with [
     not member? xw:key ["nb-rows" "generate" "setup"]
   ] xw:remove
-  foreach n-values xw:get "nb-rows" [ ? ] [
-    let y (? * 50) + [ xw:y + xw:height + 20 ] xw:of "nb-rows"
-    let label-key word "label-" ?
+  foreach range xw:get "nb-rows" [ row ->
+    let y (row * 50) + [ xw:y + xw:height + 20 ] xw:of "nb-rows"
+    let label-key word "label-" row
     xw:create-text-input label-key [
       xw:set-label "Label"
-      xw:set-text (word ?)
+      xw:set-text (word row)
       xw:set-y y
     ]
-    let shape-key word "shape-" ?
+    let shape-key word "shape-" row
     xw:create-chooser shape-key [
       xw:set-label "Shape"
       xw:set-items ["airplane" "arrow" "bug" "butterfly" "turtle"]
@@ -61,7 +61,7 @@ to generate-rows
       xw:set-x [ xw:x + xw:width ] xw:of label-key
       xw:set-y y
     ]
-    let size-key word "size-" ?
+    let size-key word "size-" row
     xw:create-slider size-key [
       xw:set-label "Size"
       xw:set-minimum 1
@@ -72,7 +72,7 @@ to generate-rows
     ]
     xw:ask (list label-key size-key shape-key) [
       ; alternate between yellow and green rows
-      xw:set-color (yellow + 3) + (10 * (? mod 2))
+      xw:set-color (yellow + 3) + (10 * (row mod 2))
     ]
   ]
 end
@@ -85,12 +85,11 @@ Finally, the **Setup** button calls the `setup` procedure, which uses the values
 ```nlogo
 to setup
   clear-all
-  let n length xw:text-inputs
-  foreach n-values n [ ? ] [
+  foreach range length xw:text-inputs [ n ->
     create-turtles 1 [
-      set label xw:get word "label-" ?
-      set shape xw:get word "shape-" ?
-      set size xw:get word "size-" ?
+      set label xw:get word "label-" n
+      set shape xw:get word "shape-" n
+      set size xw:get word "size-" n
       setxy random-xcor random-ycor
     ]
   ]
