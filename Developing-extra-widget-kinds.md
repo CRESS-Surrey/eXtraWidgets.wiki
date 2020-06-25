@@ -6,7 +6,7 @@ The eXtraWidget architecture is fairly modular. Complete understanding of it is 
 
 Here is the dependency diagram:
 
-![](https://raw.githubusercontent.com/CRESS-Surrey/eXtraWidgets/master/doc/dependencies.png?token=AA3d0n_42Njh_PmD6qb2HsSL_wuvsS-7ks5UhyUFwA%3D%3D)
+![](https://raw.githubusercontent.com/CRESS-Surrey/eXtraWidgets/master/doc/img/dependencies.png)
 
 It is basically a summary of the information contained in the main [`build.sbt`](https://github.com/CRESS-Surrey/eXtraWidgets/blob/master/build.sbt). Each module is a separate sbt sub-project and compiles to its own JAR.
 
@@ -150,7 +150,7 @@ And that's it. Don't forget to make sure that your properties are included in th
 
 ## A note about Java
 
-I think it should be possible to create new widget kinds using Java (or any other JVM language, for that matter), but I haven't tried. That being said, interacting with NetLogo in general is much easier from Scala then from Java. And there is a better chance that I will be able to help you with your project if you use Scala.
+It is also possible to create new widget kinds using Java (or any other JVM language, for that matter). That being said, interacting with NetLogo in general is much easier from Scala then from Java. And there is a better chance that I will be able to help you with your project if you use Scala.
 
 ## Getting help
 
