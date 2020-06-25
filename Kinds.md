@@ -28,7 +28,7 @@ Extra tabs created by the extension are inserted between NetLogo's main Interfac
 `xw:create-tab` | `xw:tabs` | None
 
 Property | [Getter](Primitives#xwproperty) | [Setter](Primitives#xwset-property) | Type | Default
---- | --- | --- | --- | --- | ---
+--- | --- | --- | --- | ---
 [Color](Properties#color) | `xw:color` | `xw:set-color` | [Color](Colors) | `white`
 [Enabled?](Properties#enabled) | `xw:enabled?` | `xw:set-enabled?` | Boolean | `true`
 [Key](Properties#key) | `xw:key` | None | String | n/a
